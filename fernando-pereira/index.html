@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fernando Pereira · Fisioterapia e osteopatia em Icaraí, Niterói</title>
+<meta name="description" content="Fisioterapia e osteopatia em Icaraí, Niterói, com Fernando Pereira. Avaliação completa, técnicas manuais e nota 5,0 em 121 avaliações no Google.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#07171d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fernando Pereira · Fisioterapia e osteopatia em Niterói">
+<meta property="og:description" content="Seu corpo encontra o próprio equilíbrio. Atendimento em Icaraí, com agendamento pelo WhatsApp.">
+<meta property="og:image" content="https://suporteskoupa-coder.github.io/fc-previas/fernando-pereira/img/share.jpg">
+<meta property="og:url" content="https://suporteskoupa-coder.github.io/fc-previas/fernando-pereira/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/fernando-jaleco.webp">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js">
+<link rel="preload" as="fetch" href="spine/spine.bin" crossorigin>
+<script>
+  // o movimento só liga se o visitante permite, e se a biblioteca chegar
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('anim');
+    setTimeout(function () { if (!window.__ok) document.documentElement.classList.remove('anim'); }, 3500);
+  }
+</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous"></script>
+<style>
+:root{
+  --ink:#07171d; --petrol:#0d2c37; --deep:#0a2029; --bone:#f4eee3; --mute:#a3b8bc; --line:rgba(244,238,227,.16);
+  --cy:#27b4ef; --cy-ink:#065f8a; --paper:#e6ebe8; --paper-ink:#0b2028; --paper-mute:#48606a;
+  --px:clamp(20px,4.2vw,72px); --ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0}
+html{background:var(--ink);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.6 "Mona Sans",system-ui,sans-serif;font-stretch:100%;color:var(--bone);background:var(--ink);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--cy);outline-offset:4px;border-radius:4px}
+.skip{position:fixed;left:12px;top:-60px;background:var(--bone);color:var(--ink);padding:10px 16px;z-index:50;border-radius:6px}
+.skip:focus{top:12px}
+h1,h2,h3{font-weight:640;font-stretch:118%;letter-spacing:-.035em;line-height:.96;text-wrap:balance}
+.d2{font-size:clamp(38px,5.6vw,92px)}
+.wrap{padding-inline:var(--px);max-width:1680px;margin-inline:auto}
+#spine{position:fixed;inset:0;width:100vw;height:100vh;height:100lvh;z-index:2;pointer-events:none;opacity:0}
+.hero,#agendar{touch-action:pan-y pinch-zoom}
+html.spine-hover body{cursor:grab}
+html.spine-grab,html.spine-grab *{cursor:grabbing!important;user-select:none}
+.grain{position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(60vw 70vh at 66% 38%,#15485a 0,rgba(13,44,55,.75) 42%,transparent 75%),radial-gradient(50vw 60vh at 0 100%,#0b2a35,transparent 70%)}
+
+/* topo */
+.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:18px var(--px);transition:transform .5s var(--ease),background .3s}
+.nav.bg{background:rgba(7,23,29,.92)}
+.nav.up{transform:translateY(-110%)}
+.brand{min-height:44px;display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:620;font-stretch:112%;letter-spacing:-.02em;font-size:17px;line-height:1.1}
+.brand svg{width:20px;height:36px}
+.nav ul{display:flex;gap:30px;list-style:none;padding:0;font-size:15px}
+.nav ul a{text-decoration:none;padding:12px 0;background:linear-gradient(currentColor,currentColor) 0 78%/0 1px no-repeat;transition:background-size .35s var(--ease)}
+.nav ul a:hover{background-size:100% 1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:999px;background:var(--cy);color:#04161d;font-weight:620;text-decoration:none;line-height:1.2;transition:transform .35s var(--ease),background .25s}
+.btn:hover{background:#62caf7;transform:translateY(-2px)} .btn:active{transform:scale(.98)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.s{min-height:46px;padding:11px 20px;font-size:15px}
+
+/* abertura */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:110px var(--px) 34px;overflow:clip}
+.hero h1{position:relative;z-index:1;font-size:clamp(45px,min(7.9vw,14.4vh),150px);line-height:.93;margin-bottom:clamp(22px,3.2vh,40px)}
+.hero h1 .l{display:block;overflow:clip;overflow-clip-margin:.18em;padding-bottom:.05em}
+.hero h1 .l>span{display:inline-block}
+.eq i{display:inline-block;font-style:normal;color:var(--cy);transform-origin:50% 86%;will-change:transform}
+.portrait{position:absolute;z-index:1;right:max(1.5vw,calc(50vw - 860px));bottom:0;height:min(88vh,64vw);height:min(88svh,64vw);aspect-ratio:969/1210;overflow:hidden;pointer-events:none;
+  -webkit-mask:linear-gradient(#000 72%,transparent 99%);mask:linear-gradient(#000 72%,transparent 99%)}
+.portrait img{width:100%;height:auto}
+.lead{position:relative;z-index:3;max-width:33ch;font-size:clamp(17px,1.28vw,21px);line-height:1.5;margin-bottom:26px;color:#dbe4e2}
+.cta{position:relative;z-index:3;display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
+.rate{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:15px;min-height:44px;color:#dbe4e2}
+.rate b{font-size:20px;font-stretch:115%;color:var(--bone)} .rate .st{color:#ffc83d;letter-spacing:1px}
+.rate:hover span:last-child{text-decoration:underline;text-underline-offset:4px}
+.hint{position:absolute;z-index:3;left:57.5%;bottom:40px;display:flex;align-items:center;gap:12px;font-size:14px;line-height:1.3;opacity:0;transition:opacity .8s .6s;pointer-events:none;background:rgba(7,23,29,.72);padding:10px 16px 10px 12px;border-radius:999px}
+.spine-on .hint{opacity:1}
+.hint svg{width:30px;height:30px;color:var(--cy);flex:none}
+.hint em{font-style:normal;color:var(--mute);display:block}
+.hint em b{color:#74cff7;font-weight:560}
+.hint.off em b{color:#ff9d5c}
+.no-spine .hint{display:none}
+.anim .hint svg{animation:nudge 2.6s var(--ease) infinite}
+@keyframes nudge{0%,55%,100%{transform:none}70%{transform:translateX(-6px)}85%{transform:translateX(5px)}}
+
+/* manifesto */
+.mani{position:relative;padding-block:26vh 34vh}
+.mani p{position:relative;z-index:3;font-size:clamp(30px,4.35vw,74px);line-height:1.08;font-stretch:112%;font-weight:560;letter-spacing:-.03em;max-width:15.5em}
+.mani .w{color:var(--bone)} .anim .mani .w{color:rgba(163,184,188,.24)}
+.mani .by{display:block;margin-top:38px;font:400 17px/1.5 "Mona Sans",sans-serif;letter-spacing:0;color:var(--mute)}
+
+/* mapa da coluna */
+.map{position:relative;height:560vh}
+.map .pin{position:sticky;top:0;z-index:3;height:100vh;height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:96px var(--px) 40px;gap:4vw;overflow:clip}
+.map .left{position:relative;z-index:3;display:flex;flex-direction:column;justify-content:space-between;pointer-events:none}
+.map .left>*{pointer-events:auto}
+.map h2{max-width:6.4em}
+.regs{list-style:none;padding:0;display:grid;gap:2px;justify-items:start}
+.regs button{display:flex;align-items:center;gap:16px;min-height:46px;padding:6px 16px 6px 0;font-size:18px;text-align:left;color:var(--mute);transition:color .3s}
+.regs button::before{content:"";width:22px;height:2px;background:currentColor;transition:width .45s var(--ease),background .3s}
+.regs button:hover{color:var(--bone)}
+.regs button[aria-current=true]{color:var(--bone);font-weight:620}
+.regs button[aria-current=true]::before{width:58px;background:var(--cy)}
+.map .right{position:relative;z-index:3;display:grid;align-items:center;justify-items:end}
+.card{grid-area:1/1;width:min(100%,25.5rem);opacity:0;visibility:hidden;transform:translateY(26px);transition:opacity .35s,transform .6s var(--ease),visibility 0s .35s}
+.card.on{opacity:1;visibility:visible;transform:none;transition:opacity .5s .1s,transform .7s var(--ease) .1s}
+.card .v{font-size:15px;color:#74cff7;font-weight:560}
+.card h3{font-size:clamp(34px,3.5vw,58px);margin:10px 0 20px}
+.card p{color:#d5dfde}
+.card p+p{margin-top:12px;color:var(--mute);font-size:16px}
+.card .go{display:inline-flex;align-items:center;gap:10px;margin-top:24px;min-height:44px;font-weight:620;text-decoration:none;border-bottom:1px solid var(--cy);padding-bottom:2px}
+.card .go svg{width:18px;height:18px;transition:transform .35s var(--ease)} .card .go:hover svg{transform:translateX(5px)}
+.note{font-size:14px;color:var(--mute);max-width:34ch}
+
+/* consulta */
+.light{position:relative;z-index:4;background:var(--paper);color:var(--paper-ink)}
+.first{padding-block:clamp(90px,13vh,160px) clamp(70px,10vh,130px)}
+.first .top{display:grid;grid-template-columns:1.25fr .75fr;gap:5vw;align-items:end;margin-bottom:clamp(44px,7vh,90px)}
+.first .top p{color:var(--paper-mute);font-size:19px;max-width:36ch}
+.steps{list-style:none;padding:0;display:grid;gap:26px}
+.step{position:sticky;top:calc(88px + var(--i)*16px);display:grid;grid-template-columns:1fr 1fr;min-height:min(70vh,640px);border-radius:26px;overflow:hidden;background:var(--bg);color:var(--fg)}
+.step .t{padding:clamp(28px,3.6vw,64px);display:flex;flex-direction:column;justify-content:space-between;gap:34px}
+.step h3{font-size:clamp(32px,4vw,66px)}
+.step p,.step dd{font-size:18px;line-height:1.55;max-width:40ch}
+.step dl{display:grid;gap:16px} .step dt{font-weight:640;font-size:18px} .step dd{margin:2px 0 0;opacity:.84}
+.step figure{position:relative;overflow:hidden;min-height:320px;margin:0}
+.step figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.s1{--bg:#0d2c37;--fg:#f4eee3} .s2{--bg:#fff;--fg:#0b2028} .s3{--bg:#27b4ef;--fg:#03161e}
+
+/* formação */
+.form{position:relative;z-index:4;background:var(--ink);padding-block:clamp(100px,15vh,190px) 0;overflow:clip}
+.form .head{display:grid;grid-template-columns:1.2fr .8fr;gap:5vw;align-items:end}
+.form .head p{color:var(--mute);font-size:19px;max-width:38ch}
+.duo{position:relative;margin-top:clamp(30px,5vh,70px);display:grid;place-items:end center;isolation:isolate}
+.duo::before{content:"";position:absolute;inset:4% 0 0;background:radial-gradient(46% 62% at 50% 62%,#1a5468,transparent 72%);z-index:-1}
+.duo .big{position:absolute;left:0;right:0;top:2%;text-align:center;font-weight:700;font-stretch:125%;letter-spacing:-.05em;line-height:.9;font-size:20.2vw;color:rgba(39,180,239,.17);z-index:-1;white-space:nowrap}
+.duo img{width:min(1000px,74vw);filter:drop-shadow(0 30px 60px rgba(0,0,0,.45));-webkit-mask:linear-gradient(#000 80%,transparent 100%);mask:linear-gradient(#000 80%,transparent 100%)}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:-1px;position:relative;z-index:2}
+.nums div{padding:clamp(26px,3.4vw,54px) 24px clamp(26px,3.4vw,54px) 0}
+.nums div+div{border-left:1px solid var(--line);padding-left:clamp(20px,2.6vw,44px)}
+.nums b{display:block;font-size:clamp(50px,7.2vw,124px);font-stretch:120%;letter-spacing:-.05em;line-height:.9;font-weight:640}
+.nums b small{font-size:.36em;letter-spacing:-.02em;margin-left:.3em;color:var(--cy)}
+.nums div>span{display:block;margin-top:16px;color:var(--mute);max-width:27ch;line-height:1.45}
+.cred{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,110px);padding-block:clamp(60px,9vh,120px);align-items:center}
+.cred ul{list-style:none;padding:0;border-top:1px solid var(--line)}
+.cred li{display:flex;justify-content:space-between;gap:22px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line);font-size:19px;font-weight:560}
+.cred li span{color:var(--mute);font-size:16px;font-weight:400;text-align:right}
+.mob{position:relative;border-radius:26px;overflow:hidden;min-height:440px;display:flex;align-items:flex-end}
+.mob img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%;transition:transform 1s var(--ease)}
+.mob:hover img{transform:scale(1.03)}
+.mob::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 35%,rgba(4,16,21,.94) 92%)}
+.mob div{position:relative;z-index:1;padding:clamp(22px,2.4vw,38px)}
+.mob h3{font-size:clamp(27px,2.5vw,42px);margin-bottom:12px} .mob p{color:#d3dddc;max-width:36ch}
+
+/* avaliações */
+.rev{position:relative;z-index:4;background:var(--cy);color:#03161e;padding-block:clamp(90px,13vh,170px);overflow:clip}
+.rev .g{display:grid;grid-template-columns:minmax(0,1.05fr) 280px minmax(0,1fr);gap:4vw;align-items:center}
+.rev .n{font-size:clamp(130px,21vw,380px);font-weight:700;font-stretch:118%;letter-spacing:-.075em;line-height:.78;margin-left:-.05em}
+.rev .n+p{font-size:clamp(22px,2vw,32px);line-height:1.2;font-weight:560;font-stretch:108%;letter-spacing:-.02em;margin:clamp(44px,5.4vw,96px) 0 22px;max-width:16em}
+.rev svg.bars{width:100%;height:min(74vh,700px);overflow:visible;display:block}
+.rev blockquote{padding:26px 0;border-top:1.5px solid rgba(3,22,30,.35);font-size:clamp(19px,1.5vw,25px);line-height:1.36;letter-spacing:-.012em;font-weight:500}
+.rev blockquote footer{margin-top:12px;font-size:15px;font-weight:400;letter-spacing:0}
+.rev .lk{display:inline-flex;min-height:48px;align-items:center;font-weight:640;text-underline-offset:5px}
+.rev .fine{font-size:14px;padding-top:20px;border-top:1.5px solid rgba(3,22,30,.35);max-width:46ch}
+
+/* agendar */
+.book{position:relative;padding-block:clamp(110px,17vh,210px) clamp(80px,12vh,150px);min-height:100vh}
+.book .in{position:relative;z-index:3;max-width:760px}
+.book fieldset{border:0;padding:0;margin-top:36px}
+.book legend{font-size:19px;font-weight:620;margin-bottom:14px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:block;padding:12px 20px;min-height:48px;border:1px solid rgba(244,238,227,.34);border-radius:999px;background:rgba(7,23,29,.6);line-height:1.35;transition:background .25s,color .25s,border-color .25s}
+.chips label:hover span{border-color:var(--bone)}
+.chips input:checked+span{background:var(--bone);color:var(--ink);border-color:var(--bone);font-weight:560}
+.chips input:focus-visible+span{outline:2px solid var(--cy);outline-offset:3px}
+.msg{margin:40px 0 22px;padding:20px 24px;border-radius:20px 20px 20px 4px;background:#12404f;max-width:560px;line-height:1.5}
+.msg b{display:block;font-size:14px;font-weight:400;color:var(--mute);margin-bottom:6px}
+.book .fine{font-size:15px;color:var(--mute);margin-top:22px}
+
+footer.end{position:relative;z-index:4;background:#041015;padding:clamp(50px,7vw,100px) 0 30px;overflow:clip}
+.end .r{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:34px;font-size:16px;color:var(--mute)}
+.end .r b{color:var(--bone);display:block;font-weight:620;margin-bottom:6px}
+.end a{display:inline-block;padding:9px 0;text-underline-offset:4px}
+.todo{color:#ffc27a}
+.word{font-size:10.6vw;font-weight:700;font-stretch:113%;letter-spacing:-.06em;line-height:.86;white-space:nowrap;margin:clamp(40px,6vw,90px) 0 24px}
+.end .leg{font-size:13.5px;line-height:1.55;color:#8aa0a6;display:grid;grid-template-columns:1fr auto;gap:24px;border-top:1px solid var(--line);padding-top:20px}
+.end .leg p{max-width:86ch}
+.bar{display:none}
+
+.anim .rv{opacity:0;transform:translateY(34px)}
+
+@media (max-width:1023px){
+  .nav ul{display:none}
+  .rev .g{grid-template-columns:1fr 130px}
+  .rev .quotes{grid-column:1/-1}
+  .cred{grid-template-columns:1fr}
+  .first .top,.form .head{grid-template-columns:1fr;gap:22px}
+}
+@media (max-width:1199px) and (min-width:768px){ .hint{bottom:106px;left:auto;right:var(--px)} .rate{background:rgba(7,23,29,.8);padding:4px 16px;border-radius:999px} .card{width:min(100%,19.5rem)} }
+@media (max-width:767px){
+  body{font-size:16.5px}
+  .nav{padding-block:12px} .nav .btn{display:none}
+  .hero{justify-content:flex-start;padding-top:86px;padding-bottom:0;min-height:max(100svh,620px)}
+  .hero h1{font-size:min(11.9vw,58px);margin-bottom:14px}
+  .lead{font-size:16.5px;max-width:34ch;margin-bottom:0}
+  .portrait{height:auto;width:min(80vw,38svh,440px);right:-7vw;bottom:0;aspect-ratio:969/1120;-webkit-mask:linear-gradient(#000 56%,transparent 96%);mask:linear-gradient(#000 56%,transparent 96%)}
+  .cta{position:absolute;left:var(--px);right:var(--px);bottom:calc(84px + env(safe-area-inset-bottom))}
+  .cta .btn{display:none}
+  .rate{background:rgba(7,23,29,.78);padding:6px 16px;border-radius:999px}
+  .hint{left:auto;right:var(--px);bottom:auto;font-size:13.5px;padding:8px 14px 8px 10px}
+  .hint svg{width:24px;height:24px}
+  .mani{padding-block:14vh 22vh} .mani p{font-size:33px}
+  .map{height:520vh}
+  .map .pin{display:block;padding:78px var(--px) 84px}
+  .map h2{font-size:34px;max-width:7em}
+  .hint{top:calc(var(--lead-b,372px) + 12px)}
+  .map .left{height:auto;gap:14px}
+  .regs button{font-size:15px;min-height:44px;gap:10px} .regs button::before{width:12px} .regs button[aria-current=true]::before{width:28px}
+  .map .left .note{display:none}
+  .map .right{position:absolute;inset:auto 0 0 0;padding:22px var(--px) 92px;align-items:end;justify-items:start;background:linear-gradient(transparent,rgba(7,23,29,.92) 18%,var(--ink) 60%);min-height:50svh}
+  .card h3{font-size:34px;margin:4px 0 10px} .card p{font-size:16px;line-height:1.48} .card p+p{font-size:15px;margin-top:8px} .card .go{margin-top:10px}
+  .step{grid-template-columns:1fr;position:relative;top:0;min-height:0} .step figure{min-height:0;aspect-ratio:5/4;order:-1}
+  .step .t{gap:20px;padding:28px 24px 32px}
+  .duo img{width:128vw;max-width:none} .duo .big{top:0}
+  .nums{grid-template-columns:1fr} .nums div{padding:24px 0} .nums div+div{border-left:0;border-top:1px solid var(--line);padding-left:0} .nums b{font-size:68px}
+  .cred li{font-size:17px}
+  .rev .g{grid-template-columns:minmax(0,1fr);gap:44px;position:relative} .rev .n{font-size:37vw} .rev .n+p{max-width:9.6em} .rev svg.bars{position:absolute;right:calc(var(--px) - 10px);top:0;width:150px;height:350px}
+  .book{padding-bottom:110px} .book .d2{font-size:44px;max-width:5.4em}
+  .end .r{grid-template-columns:1fr} .end .leg{grid-template-columns:1fr;gap:10px;padding-bottom:78px}
+  .bar{display:flex;position:fixed;z-index:30;inset:auto 0 0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));transition:transform .4s var(--ease)}
+  .bar.off{transform:translateY(110%)} .bar .btn{box-shadow:0 0 0 2px #07171d,0 8px 30px rgba(4,16,21,.5)}
+  .bar .btn{flex:1}
+}
+@media (max-height:760px) and (max-width:767px){ .map .pin{padding-top:56px} .map h2{font-size:27px;max-width:9em} .card p+p{display:none} .card h3{font-size:30px} .hero{padding-top:74px} .hero h1{font-size:min(11.2vw,44px)} }
+@media (max-height:700px) and (min-width:768px){ .hero{padding-top:78px;padding-bottom:24px} .hero h1{font-size:min(7.9vw,13vh)} .lead{margin-bottom:18px} .regs button{min-height:40px;font-size:16px} .map .left .note{display:none} }
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} .hint{display:none} *{animation:none!important;transition-duration:.01ms!important} }
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="grain" aria-hidden="true"></div>
+<canvas id="spine" aria-hidden="true"></canvas>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#topo" aria-label="Fernando Pereira, início">
+    <svg viewBox="0 0 20 36" fill="none" stroke="#27b4ef" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M8 2h4M6.600 7h5.500M6 12h6.500M6.700 17h7M8 22h7.500M8.500 27h7M8.500 32h5"/></svg>
+    <span>Fernando Pereira</span>
+  </a>
+  <nav aria-label="Principal"><ul>
+    <li><a href="#mapa">Onde dói</a></li><li><a href="#consulta">Primeira consulta</a></li><li><a href="#formacao">Formação</a></li><li><a href="#avaliacoes">Avaliações</a></li>
+  </ul></nav>
+  <a class="btn s" data-wa="Olá, Fernando! Vim pelo site e quero agendar uma consulta.">Agendar consulta</a>
+</header>
+
+<main id="conteudo">
+<section class="hero" id="topo" data-s="hero">
+  <div class="portrait"><img src="img/fernando-jaleco.webp" width="969" height="1406" alt="Fernando Pereira, fisioterapeuta, de jaleco branco e braços cruzados, sorrindo" fetchpriority="high"></div>
+  <h1 aria-label="Seu corpo encontra o próprio equilíbrio.">
+    <span class="l" aria-hidden="true"><span>Seu corpo</span></span>
+    <span class="l" aria-hidden="true"><span>encontra o</span></span>
+    <span class="l" aria-hidden="true"><span>próprio</span></span>
+    <span class="l" aria-hidden="true"><span class="eq" id="eq">equilíbrio.</span></span>
+  </h1>
+  <p class="lead">Fisioterapia e osteopatia em Icaraí, Niterói, com Fernando Pereira. Avaliação completa e técnicas manuais.</p>
+  <div class="cta">
+    <a class="btn" data-wa="Olá, Fernando! Vim pelo site e quero agendar uma consulta."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Zm0 18.200a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-2.970.78.8-2.890-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.130c-.25-.12-1.460-.72-1.680-.8-.23-.08-.4-.12-.56.13-.16.24-.64.8-.78.96-.15.16-.29.18-.53.06-.25-.12-1.040-.38-1.980-1.220a7.400 7.400 0 0 1-1.370-1.710c-.14-.24 0-.37.11-.5.11-.1.25-.28.37-.42.12-.15.16-.25.24-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.340-.76-1.840-.2-.48-.4-.41-.56-.42h-.48c-.16 0-.43.06-.65.31-.23.24-.86.84-.86 2.050s.88 2.380 1 2.540c.12.17 1.730 2.640 4.200 3.700.59.26 1.040.4 1.400.52.59.18 1.120.16 1.540.1.47-.07 1.460-.6 1.660-1.170.2-.58.2-1.070.15-1.170-.06-.11-.23-.17-.48-.29Z"/></svg>Agendar pelo WhatsApp</a>
+    <a class="rate" href="https://www.google.com/maps/search/?api=1&query=Fernando%20Pereira%20Fisioterapia%20e%20Osteopatia%20em%20Niter%C3%B3i" target="_blank" rel="noopener"><b>5,0</b><span class="st" aria-hidden="true">★★★★★</span><span>121 avaliações no Google</span></a>
+  </div>
+  <div class="hint" id="hint" aria-hidden="true">
+    <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9 2.500 15 8 21M22 9l5.500 6L22 21M3 15h24"/></svg>
+    <span>Puxe a coluna e solte<em>Agora: <b id="state">voltando ao eixo</b></em></span>
+  </div>
+</section>
+
+<section class="mani wrap" data-s="mani">
+  <p id="lit">O osteopata não cuida apenas de dores nas costas e estalos nas articulações. Olhamos para o corpo como um todo.<span class="by">Fernando Pereira</span></p>
+</section>
+
+<section class="map" id="mapa" data-s="map" aria-label="Onde dói">
+  <div class="pin">
+    <div class="left">
+      <h2 class="d2">Onde o seu corpo reclama?</h2>
+      <ul class="regs" id="regs">
+        <li><button type="button">Cabeça e mandíbula</button></li>
+        <li><button type="button">Cervical</button></li>
+        <li><button type="button">Torácica</button></li>
+        <li><button type="button">Lombar</button></li>
+        <li><button type="button">Sacro e pelve</button></li>
+      </ul>
+      <p class="note">Exemplos de queixas. O que pode ser tratado, e como, depende da avaliação de cada pessoa.</p>
+    </div>
+    <div class="right" id="cards" aria-live="polite">
+      <article class="card"><p class="v">Atlas, áxis e ATM</p><h3>Cabeça e mandíbula</h3><p>Bruxismo, dor na articulação da mandíbula, dor de cabeça que parece começar na nuca.</p><p>A avaliação olha a mandíbula e as primeiras vértebras em conjunto.</p><a class="go" data-wa="Olá, Fernando! Vim pelo site. Minha queixa é na cabeça ou na mandíbula e quero agendar uma avaliação.">Falar sobre a mandíbula</a></article>
+      <article class="card"><p class="v">C3 a C7</p><h3>Cervical</h3><p>Pescoço travado, trapézio sempre tenso, incômodo que desce para o ombro e o braço.</p><p>Testes de mobilidade, tecidos moles e mobilização neural, quando indicada.</p><a class="go" data-wa="Olá, Fernando! Vim pelo site. Minha queixa é na cervical e quero agendar uma avaliação.">Falar sobre a cervical</a></article>
+      <article class="card"><p class="v">T1 a T12</p><h3>Torácica</h3><p>Dor perto da escápula, ombro limitado, a sensação de não conseguir respirar fundo.</p><p>Postura, articulações e diafragma entram na mesma conversa.</p><a class="go" data-wa="Olá, Fernando! Vim pelo site. Minha queixa é na região torácica ou no ombro e quero agendar uma avaliação.">Falar sobre a torácica</a></article>
+      <article class="card"><p class="v">L1 a L5</p><h3>Lombar</h3><p>Coluna travada, hérnia de disco, dor no ciático que desce pela perna.</p><p>Na osteopatia visceral, a tensão na lombar também é investigada em quem convive com intestino preso e estufamento.</p><a class="go" data-wa="Olá, Fernando! Vim pelo site. Minha queixa é na lombar e quero agendar uma avaliação.">Falar sobre a lombar</a></article>
+      <article class="card"><p class="v">Sacro e cóccix</p><h3>Sacro e pelve</h3><p>Quadril, joelho, tornozelo e as mudanças do corpo durante a gestação.</p><p>A base da coluna liga o tronco às pernas, e a avaliação segue essa ligação.</p><a class="go" data-wa="Olá, Fernando! Vim pelo site. Minha queixa é no quadril ou na pelve e quero agendar uma avaliação.">Falar sobre a pelve</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="light first" id="consulta" data-s="off">
+  <div class="wrap">
+    <div class="top">
+      <h2 class="d2 rv">Como funciona a primeira consulta</h2>
+      <p class="rv">Um protocolo clínico em três fases, para entender o seu caso e montar um plano terapêutico só seu.</p>
+    </div>
+    <ol class="steps">
+      <li class="step s1" style="--i:0"><div class="t"><h3>Anamnese</h3><p>Uma entrevista para compreender não apenas a queixa principal, mas todo o seu histórico: traumas antigos, cirurgias, hábitos de vida e o funcionamento dos sistemas do corpo.</p></div>
+        <figure><img src="img/avaliacao.jpg" width="1200" height="942" alt="Fernando Pereira de casaco azul-marinho apoiando as mãos no abdômen de uma pessoa deitada na maca" loading="lazy"></figure></li>
+      <li class="step s2" style="--i:1"><div class="t"><h3>Avaliação física e biomecânica</h3><dl><div><dt>Exame postural</dt><dd>Análise estática para identificar compensações.</dd></div><div><dt>Testes de mobilidade</dt><dd>Manobras para detectar restrições em articulações, tecidos moles e fáscias.</dd></div><div><dt>Palpação osteopática</dt><dd>Técnica manual que avalia a textura e a vitalidade dos tecidos.</dd></div></dl></div>
+        <figure><img src="img/pe.jpg" width="1100" height="1161" alt="Fernando avaliando o tornozelo de uma pessoa deitada na maca" loading="lazy"></figure></li>
+      <li class="step s3" style="--i:2"><div class="t"><h3>Intervenção terapêutica</h3><p>Uma vez identificadas as disfunções, o tratamento começa na mesma consulta, com técnicas exclusivamente manuais.</p></div>
+        <figure><img src="img/maos.jpg" width="1620" height="1350" alt="Mãos de Fernando sobrepostas aplicando técnica manual no abdômen" loading="lazy"></figure></li>
+    </ol>
+  </div>
+</section>
+
+<section class="form" id="formacao" data-s="off">
+  <div class="wrap head">
+    <h2 class="d2 rv">Duas graduações. Um olhar só.</h2>
+    <p class="rv">Fernando é graduado em Fisioterapia e em Educação Física. Quem trata a dor é a mesma pessoa que entende de treino.</p>
+  </div>
+  <div class="duo"><span class="big" aria-hidden="true">equilíbrio</span><img src="img/fernando-dois.webp" width="1487" height="993" alt="Fernando Pereira em duas versões na mesma imagem: de casaco azul-marinho e de jaleco branco" loading="lazy"></div>
+  <div class="wrap">
+    <div class="nums">
+      <div><b><span class="ct" data-n="5">5</span><small>anos</small></b><span>de formação em osteopatia na Escola de Osteopatia de Madrid, concluída em 2026.</span></div>
+      <div><b>+<span class="ct" data-n="500">500</span><small>h</small></b><span>de prática clínica supervisionada durante essa formação.</span></div>
+      <div><b><span class="ct" data-n="2">2</span></b><span>graduações: Fisioterapia e Educação Física.</span></div>
+    </div>
+    <div class="cred">
+      <ul class="rv">
+        <li>Osteopatia<span>Escola de Osteopatia de Madrid</span></li>
+        <li>Musculação e Treinamento de Força<span>Pós-graduação, UFRJ</span></li>
+        <li>Quiropraxia clínica<span>Formação</span></li>
+        <li>Posturologia<span>Formação</span></li>
+        <li>Mobilização neural<span>Formação</span></li>
+        <li>Functional Movement Screen<span>FMS</span></li>
+      </ul>
+      <div class="mob rv"><img src="img/mobilidade.jpg" width="1100" height="1069" alt="Fernando ajoelhado no tatame fazendo um exercício de rotação de tronco" loading="lazy"><div><h3>Mobilidade também se treina</h3><p>Aula de XF Mobilidade na XFUSION Academia, segundas e quartas, das 18h30 às 19h.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="rev" id="avaliacoes" data-s="off">
+  <div class="wrap g">
+    <div>
+      <p class="n" aria-hidden="true">5,0</p>
+      <p><span class="sr">Nota 5,0. </span>121 avaliações no Google. Cada vértebra desta coluna é uma delas.</p>
+      <a class="lk" href="https://www.google.com/maps/search/?api=1&query=Fernando%20Pereira%20Fisioterapia%20e%20Osteopatia%20em%20Niter%C3%B3i" target="_blank" rel="noopener">Ler todas no Google</a>
+    </div>
+    <svg class="bars" id="bars" viewBox="0 0 300 700" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+    <div class="quotes">
+      <blockquote>“Seu jeitinho calmo é um presente, e eu como gestante no momento, me senti muito confortável e bem assistida durante esses últimos meses!”<footer>Avaliação pública no Google</footer></blockquote>
+      <blockquote>“[…] sempre explicando tudo com clareza e transmitindo confiança.”<footer>Avaliação pública no Google</footer></blockquote>
+      <blockquote>“Sempre que venho à Niterói marcar uma sessão de osteopatia é o cuidado que eu me proporciono.”<footer>Avaliação pública no Google</footer></blockquote>
+      <p class="fine">Trechos sem identificação do paciente. Cada caso é único e nenhum relato é promessa de resultado.</p>
+    </div>
+  </div>
+</section>
+
+<section class="book wrap" id="agendar" data-s="book">
+  <div class="in">
+    <h2 class="d2">Conta pra ele onde começou.</h2>
+    <form id="f">
+      <fieldset><legend>Onde incomoda?</legend><div class="chips">
+        <label><input type="checkbox" name="o" value="lombar"><span>Lombar</span></label><label><input type="checkbox" name="o" value="cervical"><span>Cervical</span></label><label><input type="checkbox" name="o" value="mandíbula"><span>Mandíbula</span></label><label><input type="checkbox" name="o" value="ombro"><span>Ombro</span></label><label><input type="checkbox" name="o" value="quadril ou joelho"><span>Quadril ou joelho</span></label><label><input type="checkbox" name="o" value="ciático"><span>Ciático</span></label><label><input type="checkbox" name="o" value="intestino"><span>Intestino</span></label><label><input type="checkbox" name="o" value="outra região"><span>Outro</span></label>
+      </div></fieldset>
+      <fieldset><legend>Há quanto tempo?</legend><div class="chips">
+        <label><input type="radio" name="t" value="Começou há poucos dias"><span>Poucos dias</span></label><label><input type="radio" name="t" value="Começou há algumas semanas"><span>Semanas</span></label><label><input type="radio" name="t" value="Já faz meses"><span>Meses</span></label><label><input type="radio" name="t" value="Já faz mais de um ano"><span>Mais de um ano</span></label>
+      </div></fieldset>
+      <p class="msg" aria-live="polite"><b>Sua mensagem</b><span id="m">Olá, Fernando! Vim pelo site e quero agendar uma consulta.</span></p>
+      <a class="btn" id="send" data-wa="Olá, Fernando! Vim pelo site e quero agendar uma consulta.">Enviar pelo WhatsApp</a>
+    </form>
+    <p class="fine">Atendimento em Icaraí, Niterói. Horários combinados pelo WhatsApp (21) 97652-6112.</p>
+  </div>
+</section>
+</main>
+
+<footer class="end">
+  <div class="wrap">
+    <div class="r">
+      <div><b>Fernando Pereira</b>Fisioterapeuta<br><span class="todo">CREFITO-2 nº a confirmar</span></div>
+      <div><b>Atendimento</b>Icaraí, Niterói, RJ<br><span class="todo">Endereço e horários a confirmar</span></div>
+      <div><b>Contato</b><a data-wa="Olá, Fernando! Vim pelo site e quero agendar uma consulta.">WhatsApp (21) 97652-6112</a><br><a href="https://www.instagram.com/dr.fernando_pereira/" target="_blank" rel="noopener">@dr.fernando_pereira</a></div>
+    </div>
+    <div class="word" aria-hidden="true">Fernando Pereira</div>
+    <div class="leg"><p>As informações deste site não substituem a avaliação presencial. Imagens do acervo de Fernando Pereira, publicadas entre 2024 e 2026. Coluna 3D modelada para este site, de caráter ilustrativo.</p><p>Prévia por FC Design</p></div>
+  </div>
+</footer>
+<div class="bar"><a class="btn" data-wa="Olá, Fernando! Vim pelo site e quero agendar uma consulta.">Agendar pelo WhatsApp</a></div>
+
+<script type="module" src="spine/spine.js"></script>
+<script>
+(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+  var root = document.documentElement, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var wa = function (t) { return 'https://wa.me/5521976526112?text=' + encodeURIComponent(t); };
+  $$('[data-wa]').forEach(function (a) { a.href = wa(a.dataset.wa); a.target = '_blank'; a.rel = 'noopener'; });
+  $$('.card .go').forEach(function (a) { a.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9h13M10 4l5 5-5 5"/></svg>'); });
+
+  /* letras de "equilíbrio" acompanham a coluna */
+  var eq = $('#eq'), letters = []; eq.innerHTML = eq.textContent.split('').map(function (c) { return '<i>' + c + '</i>'; }).join(''); letters = $$('i', eq);
+  /* palavras do manifesto */
+  var lit = $('#lit'), by = $('.by', lit), txt = lit.firstChild.textContent.trim(); lit.firstChild.remove();
+  by.insertAdjacentHTML('beforebegin', txt.split(/\s+/).map(function (w) { return '<span class="w">' + w + '</span>'; }).join(' '));
+
+  /* 121 vértebras, uma por avaliação */
+  var bars = $('#bars'), NS = 'http://www.w3.org/2000/svg', B = [];
+  for (var i = 0; i < 121; i++) {
+    var t = i / 120, sac = t > .88 ? (t - .88) / .12 : 0, w = (26 + 92 * Math.pow(t, .75)) * (1 - sac * .8), y = 6 + t * 688, x = 138 + Math.sin(t * Math.PI * 2 - .5) * 46 * (.5 + .5 * t) + sac * 34;
+    var r = document.createElementNS(NS, 'g'), a1 = document.createElementNS(NS, 'path'), a2 = document.createElementNS(NS, 'path'), pr = 14 + 26 * Math.sin(t * Math.PI), dy = 10 * Math.sin(t * Math.PI);
+    a1.setAttribute('d', 'M' + (x - w / 2) + ' ' + y + 'h' + w); a2.setAttribute('d', 'M' + (x + w / 2 + 7) + ' ' + y + 'l' + pr * (1 - sac) + ' ' + dy);
+    a1.setAttribute('stroke-width', 2.7); a2.setAttribute('stroke-width', 1.7); r.setAttribute('stroke', '#03161e'); r.setAttribute('stroke-linecap', 'round'); r.setAttribute('fill', 'none'); r.appendChild(a1); if (sac < .9) r.appendChild(a2);
+    bars.appendChild(r); B.push(r);
+  }
+
+  /* compositor da mensagem */
+  var f = $('#f'), m = $('#m'), send = $('#send');
+  f.addEventListener('change', function () {
+    var o = $$('input[name=o]:checked', f).map(function (n) { return n.value; }), tt = $('input[name=t]:checked', f);
+    var l = o.length > 1 ? o.slice(0, -1).join(', ') + ' e ' + o[o.length - 1] : o[0];
+    var s = 'Olá, Fernando! Vim pelo site.' + (l ? ' Meu incômodo é em: ' + l + '.' : '') + (tt ? ' ' + tt.value + '.' : '') + ' Quero agendar uma consulta.';
+    m.textContent = s; send.href = wa(s);
+  });
+  f.addEventListener('submit', function (e) { e.preventDefault(); send.click(); });
+
+  /* direção da coluna 3D por trecho da página */
+  var secs = $$('[data-s]'), map = $('#mapa'), cards = $$('.card'), btns = $$('#regs button'), step = -1;
+  var FOCUS = [.955, .86, .58, .255, .1], YAW = [-1.0, -2.35, -2.5, -.75, -2.7], SIZE = [3.1, 2.7, 1.75, 2.15, 2.2], REGION = [4, 3, 2, 1, 0];
+  function setStep(k) {
+    if (k === step) return; step = k;
+    cards.forEach(function (c, i) { c.classList.toggle('on', i === k); });
+    btns.forEach(function (b, i) { b.setAttribute('aria-current', i === k ? 'true' : 'false'); });
+    var s = window.__spine; if (s && s.ready && !reduce) s.kick(i % 2 ? 2.5 : -2.5);
+  }
+  btns.forEach(function (b, i) { b.addEventListener('click', function () { var r = map.getBoundingClientRect(), top = r.top + scrollY, h = map.offsetHeight - innerHeight; scrollTo({ top: top + h * ((i + .5) / 5), behavior: reduce ? 'auto' : 'smooth' }); }); });
+  setStep(0);
+  function heroBox() { root.style.setProperty('--lead-b', $('.lead').offsetTop + $('.lead').offsetHeight + 'px'); var t = $('.lead').getBoundingClientRect().bottom + scrollY + 18, b = innerHeight - 104, h = Math.max(220, b - t); return { s: h / innerHeight, y: 1 - 2 * (t + h / 2) / innerHeight }; }
+  var bar = $('.bar'), book = $('#agendar');
+  var lastY = scrollY, nav = $('#nav');
+  function drive() {
+    var s = window.__spine, mid = innerHeight * .55, cur = secs[0], mob = innerWidth < 768, tab = innerWidth < 1200;
+    secs.forEach(function (n) { if (n.getBoundingClientRect().top <= mid) cur = n; });
+    var rc = cur.getBoundingClientRect(), p = Math.max(0, Math.min(1, -rc.top / Math.max(1, rc.height - innerHeight)));
+    if (cur === map) setStep(Math.min(4, Math.floor(p * 5)));
+    if (s) {
+      var a = cur.dataset.s;
+      if (a === 'hero') { var hb = heroBox(); var q = Math.max(0, Math.min(1, -rc.top / innerHeight)); s.set(mob ? { x: -.52, y: hb.y, size: hb.s, yaw: -.95, focus: .5, alpha: 1, region: -1, tilt: 0 } : { x: tab ? .1 : .19, y: -.06, size: .85, yaw: -1.0 - q * .6, focus: .5, alpha: 1, region: -1, tilt: 0 }); }
+      else if (a === 'mani') s.set(mob ? { x: .62, y: 0, size: 1.15, yaw: -2.4 - p, focus: .62 - p * .25, alpha: .5, region: -1, tilt: 0 } : { x: .62, y: 0, size: 1.5, yaw: -2.2 - p * 1.1, focus: .66 - p * .3, alpha: 1, region: -1, tilt: -.1 });
+      else if (a === 'map') { var k = step; s.set(mob ? { x: k === 4 ? .46 : .54, y: .32, size: SIZE[k] * .62, yaw: YAW[k], focus: FOCUS[k], alpha: 1, region: REGION[k], tilt: 0 } : { x: (tab ? -.02 : .06) - (k === 4 ? .13 : 0), y: 0, size: SIZE[k] * (tab ? .72 * Math.min(1, innerWidth / innerHeight * 1.1) : 1), yaw: YAW[k], focus: FOCUS[k], alpha: 1, region: REGION[k], tilt: .06 }); }
+      else if (a === 'book') s.set(mob ? { x: .7, y: .1, size: 1, yaw: -.9, focus: .5, alpha: .38, region: -1, tilt: 0 } : { x: .56, y: -.02, size: .94, yaw: -.9, focus: .5, alpha: 1, region: -1, tilt: 0 });
+      else s.set({ alpha: 0, region: -1 });
+      if (cur !== map) s.S.region = -1;
+      /* sem cruzar por cima das seções claras */
+    }
+    if (scrollY < 80 || scrollY < lastY - 4) nav.classList.remove('up'); else if (scrollY > lastY + 4) nav.classList.add('up');
+    bar.classList.toggle('off', book.getBoundingClientRect().top < innerHeight * .75);
+    nav.classList.toggle('bg', scrollY > 80); lastY = scrollY;
+  }
+  addEventListener('scroll', drive, { passive: true }); addEventListener('resize', drive); addEventListener('spine:ready', function () { drive(); var s = window.__spine; s.jump(Object.assign({}, s.S)); s.cur.alpha = 0; drive(); });
+  drive();
+
+  /* assinatura do rodapé na largura exata */
+  var word = $('.word'), fit = function () { var w = word.parentNode.clientWidth - 2 * parseFloat(getComputedStyle(word.parentNode).paddingLeft), rg = document.createRange(); rg.selectNodeContents(word); var now = rg.getBoundingClientRect().width; if (now) word.style.fontSize = parseFloat(getComputedStyle(word).fontSize) * w / now + 'px'; };
+  addEventListener('resize', fit); if (document.fonts) document.fonts.ready.then(fit); fit();
+
+  /* estado ao vivo */
+  var st = $('#state'), hint = $('#hint'), was = '', held = false;
+  addEventListener('spine:grab', function () { held = true; }); addEventListener('spine:drop', function () { held = false; });
+  if (!reduce) (function tick() {
+    var s = window.__spine, d = s && s.ready ? s.dev : 0;
+    if (scrollY < innerHeight) {
+      letters.forEach(function (n, i) { var k = Math.sin(i * 1.7 + .6); n.style.transform = d < .03 ? '' : 'translateY(' + (k * d * .012).toFixed(3) + 'em) rotate(' + (k * Math.min(d, 7) * 1.9).toFixed(2) + 'deg)'; });
+      var now = held ? 'fora do eixo' : d > .7 ? 'voltando ao eixo' : 'no eixo';
+      if (now !== was) { was = now; st.textContent = now; hint.classList.toggle('off', held); }
+    }
+    requestAnimationFrame(tick);
+  })();
+
+  /* entradas e rolagem */
+  addEventListener('DOMContentLoaded', function () {
+    if (!window.gsap || !window.ScrollTrigger) { root.classList.remove('anim'); window.__ok = 1; return; }
+    window.__ok = 1; if (!root.classList.contains('anim')) return;
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.from('.hero h1 .l > span', { yPercent: 115, duration: 1.15, ease: 'expo.out', stagger: .09, delay: .1 });
+    gsap.from('.portrait img', { y: 70, scale: 1.05, opacity: 0, duration: 1.5, ease: 'expo.out', delay: .15, transformOrigin: '50% 100%' });
+    gsap.from('.lead,.cta > *', { y: 24, opacity: 0, duration: .9, ease: 'power3.out', stagger: .08, delay: .6, clearProps: 'transform,opacity' });
+    gsap.to('.portrait img', { yPercent: 9, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    gsap.to('.hero h1', { y: -70, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    gsap.to('.mani .w', { color: '#f4eee3', stagger: .1, ease: 'none', scrollTrigger: { trigger: "#lit", start: "top 78%", end: "top 12%", scrub: .4 } });
+    $$('.rv').forEach(function (n) { gsap.to(n, { opacity: 1, y: 0, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: n, start: 'top 88%' } }); });
+    $$('.step figure img').forEach(function (n) { gsap.fromTo(n, { scale: 1.12 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: n.parentNode, start: 'top bottom', end: 'center center', scrub: true } }); });
+    gsap.from('.duo img', { yPercent: 14, ease: 'none', scrollTrigger: { trigger: '.duo', start: 'top 95%', end: 'top 15%', scrub: true } });
+    gsap.fromTo('.duo .big', { fontStretch: '75%' }, { fontStretch: '125%', ease: 'none', scrollTrigger: { trigger: '.duo', start: 'top 90%', end: 'top 5%', scrub: true } });
+    $$('.ct').forEach(function (n) { var o = { v: 0 }, to = +n.dataset.n; gsap.to(o, { v: to, duration: 1.5, ease: 'power3.out', onUpdate: function () { n.textContent = Math.round(o.v); }, scrollTrigger: { trigger: n, start: 'top 90%' } }); });
+    gsap.from(B, { x: function (i) { return Math.sin(i * 12.9) * 260; }, rotation: function (i) { return Math.sin(i * 7.3) * 70; }, opacity: 0, transformOrigin: '50% 50%', duration: 1.3, ease: 'expo.out', stagger: { each: .008, from: 'end' }, scrollTrigger: { trigger: '#bars', start: 'top 78%' } });
+    gsap.from('.rev .n', { yPercent: 30, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: '.rev', start: 'top 65%' } });
+    gsap.from('.word', { yPercent: 45, ease: 'none', scrollTrigger: { trigger: '.end', start: 'top bottom', end: 'bottom bottom', scrub: true } });
+    document.fonts && document.fonts.ready.then(function () { ScrollTrigger.refresh(); drive(); });
+  });
+})();
+</script>
+<style>.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}</style>
+</body>
+</html>
