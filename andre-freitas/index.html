@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>André Freitas · Osteopatia e fisioterapia para hérnia de disco no Largo do Machado</title>
+<meta name="description" content="Osteopatia e fisioterapia para hérnia de disco e dor na coluna no Largo do Machado, Rio de Janeiro, com André Freitas. Nota 5,0 em 103 avaliações no Google.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fafaf8">
+<meta property="og:type" content="website">
+<meta property="og:title" content="André Freitas · Osteopatia para hérnia de disco">
+<meta property="og:description" content="Seu corpo de volta ao movimento. Atendimento no Largo do Machado, com agendamento pelo WhatsApp.">
+<meta property="og:image" content="https://moxter-fc.github.io/fc-previas/andre-freitas/img/share.jpg">
+<meta property="og:url" content="https://moxter-fc.github.io/fc-previas/andre-freitas/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=Manrope:wght@400..700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/andre-azul.jpg">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.min.js">
+<link rel="preload" as="fetch" href="spine/spine.bin" crossorigin>
+<script>
+  // o movimento só liga se o visitante permite, e se a biblioteca chegar
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('anim');
+    setTimeout(function () { if (!window.__ok) document.documentElement.classList.remove('anim'); }, 3500);
+  }
+</script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous"></script>
+<style>
+:root{
+  --bg:#fafaf8; --ink:#0f1c2e; --navy:#13243b; --mute:#566173; --line:rgba(15,28,46,.14);
+  --blue:#1b5fd0; --blue-2:#1450b4; --amber:#e59a2f; --sand:#efe9df;
+  --px:clamp(20px,4.2vw,72px); --ease:cubic-bezier(.2,.8,.2,1);
+  --serif:"Fraunces",Georgia,serif; --sans:"Manrope",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.6 var(--sans);color:var(--ink);background:var(--bg);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--blue);outline-offset:4px;border-radius:4px}
+.skip{position:fixed;left:12px;top:-60px;background:var(--ink);color:#fff;padding:10px 16px;z-index:50;border-radius:6px}
+.skip:focus{top:12px}
+h1,h2,h3{font-family:var(--serif);font-weight:420;font-variation-settings:"opsz" 144;letter-spacing:-.035em;line-height:.98;text-wrap:balance}
+h1 em,h2 em,h3 em{font-style:italic;font-weight:360;color:var(--blue)}
+.d2{font-size:clamp(40px,5.8vw,96px)}
+.wrap{padding-inline:var(--px);max-width:1680px;margin-inline:auto}
+.k{font:600 13px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+#spine{position:fixed;inset:0;width:100vw;height:100vh;height:100lvh;z-index:2;pointer-events:none;opacity:0}
+.hero,#agendar{touch-action:pan-y pinch-zoom}
+html.spine-hover body{cursor:grab}
+html.spine-grab,html.spine-grab *{cursor:grabbing!important;user-select:none}
+
+/* topo */
+.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:18px var(--px);transition:transform .5s var(--ease),background .3s,box-shadow .3s}
+.nav.bg{background:rgba(250,250,248,.94);box-shadow:0 1px 0 var(--line)}
+.nav.up{transform:translateY(-110%)}
+.brand{min-height:44px;display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:700;letter-spacing:-.01em;font-size:16px;line-height:1.1}
+.brand svg{width:34px;height:34px;flex:none}
+.brand small{display:block;font-weight:500;font-size:13px;color:var(--mute);letter-spacing:0}
+.nav ul{display:flex;gap:30px;list-style:none;padding:0;font-size:15px;font-weight:500}
+.nav ul a{text-decoration:none;padding:12px 0;background:linear-gradient(currentColor,currentColor) 0 78%/0 1px no-repeat;transition:background-size .35s var(--ease)}
+.nav ul a:hover{background-size:100% 1px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:999px;background:var(--blue);color:#fff;font-weight:650;text-decoration:none;line-height:1.2;transition:transform .35s var(--ease),background .25s,box-shadow .35s}
+.btn:hover{background:var(--blue-2);transform:translateY(-2px);box-shadow:0 10px 26px rgba(27,95,208,.28)} .btn:active{transform:scale(.98)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn.s{min-height:46px;padding:11px 20px;font-size:15px}
+
+/* abertura */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:110px var(--px) 40px;overflow:clip}
+.hero .k{position:relative;z-index:3;margin-bottom:22px}
+.hero h1{position:relative;z-index:3;font-size:clamp(48px,min(8.4vw,15vh),160px);line-height:.92;margin-bottom:clamp(22px,3.2vh,40px);max-width:7.6em}
+.hero h1 .l{display:block;overflow:clip;overflow-clip-margin:.2em;padding-bottom:.06em}
+.hero h1 .l>span{display:inline-block}
+.eq i{display:inline-block;font-style:italic;transform-origin:50% 86%;will-change:transform}
+.portrait{position:absolute;z-index:1;right:max(0px,calc(50vw - 860px));bottom:0;width:min(50vw,86vh,820px);aspect-ratio:1;overflow:hidden;pointer-events:none;
+  -webkit-mask:linear-gradient(#000 74%,transparent 99%);mask:linear-gradient(#000 74%,transparent 99%)}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.seal{position:absolute;z-index:3;right:calc(max(0px,calc(50vw - 860px)) + min(50vw,86vh,820px)*.06);top:clamp(96px,16vh,170px);width:clamp(108px,9vw,150px);aspect-ratio:1;color:var(--ink)}
+.seal svg{width:100%;height:100%;overflow:visible}
+.seal text{font:700 9.6px var(--sans);letter-spacing:.2em;text-transform:uppercase;fill:currentColor}
+.seal .c{position:absolute;inset:30%;border-radius:50%;background:var(--blue);display:grid;place-items:center;color:#fff;font:italic 400 clamp(22px,2vw,30px)/1 var(--serif)}
+.anim .seal svg{animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.lead{position:relative;z-index:3;max-width:34ch;font-size:clamp(17px,1.28vw,21px);line-height:1.5;margin-bottom:26px;color:#2b3648}
+.cta{position:relative;z-index:3;display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
+.rate{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:15px;min-height:44px;color:#2b3648}
+.rate b{font:600 22px var(--serif);color:var(--ink)} .rate .st{color:#e3a008;letter-spacing:1px}
+.rate:hover span:last-child{text-decoration:underline;text-underline-offset:4px}
+.hint{position:absolute;z-index:3;left:50%;bottom:44px;display:flex;align-items:center;gap:12px;font-size:14px;line-height:1.3;opacity:0;transition:opacity .8s .6s;pointer-events:none;background:rgba(255,255,255,.86);box-shadow:0 6px 24px rgba(15,28,46,.1);padding:10px 16px 10px 12px;border-radius:999px}
+.spine-on .hint{opacity:1}
+.hint svg{width:30px;height:30px;color:var(--blue);flex:none}
+.hint em{font-style:normal;color:var(--mute);display:block}
+.hint em b{color:var(--blue);font-weight:650}
+.hint.off em b{color:#c46d00}
+.no-spine .hint{display:none}
+.anim .hint svg{animation:nudge 2.6s var(--ease) infinite}
+@keyframes nudge{0%,55%,100%{transform:none}70%{transform:translateX(-6px)}85%{transform:translateX(5px)}}
+
+/* faixa de técnicas */
+.marq{position:relative;z-index:3;background:var(--ink);color:#fff;overflow:hidden;padding:20px 0;white-space:nowrap}
+.marq .tr{display:inline-flex;gap:0;will-change:transform}
+.marq span{font:italic 400 clamp(24px,2.4vw,38px)/1 var(--serif);padding-right:28px}
+.marq span::after{content:"";display:inline-block;width:.32em;height:.32em;border-radius:50%;background:var(--amber);margin-left:28px;vertical-align:.18em}
+.anim .marq .tr{animation:marq 38s linear infinite}
+@keyframes marq{to{transform:translateX(-50%)}}
+
+/* manifesto */
+.mani{position:relative;padding-block:24vh 32vh}
+.mani p{position:relative;z-index:3;font:400 clamp(32px,4.5vw,76px)/1.08 var(--serif);font-variation-settings:"opsz" 144;letter-spacing:-.03em;max-width:14.5em}
+.mani .w{color:var(--ink)} .anim .mani .w{color:rgba(15,28,46,.14)}
+.mani .w.it{font-style:italic}
+.mani .by{display:block;margin-top:38px;font:500 17px/1.5 var(--sans);letter-spacing:0;color:var(--mute)}
+
+/* mapa da hérnia */
+.map{position:relative;height:560vh}
+.map .pin{position:sticky;top:0;z-index:3;height:100vh;height:100svh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding:100px var(--px) 40px;gap:4vw;overflow:clip}
+.map .left{position:relative;z-index:3;display:flex;flex-direction:column;justify-content:space-between;pointer-events:none}
+.map .left>*{pointer-events:auto}
+.map h2{max-width:6.6em}
+.regs{list-style:none;padding:0;display:grid;gap:2px;justify-items:start}
+.regs button{display:flex;align-items:center;gap:16px;min-height:46px;padding:6px 16px 6px 0;font-size:18px;text-align:left;color:var(--mute);transition:color .3s}
+.regs button::before{content:"";width:22px;height:2px;background:currentColor;transition:width .45s var(--ease),background .3s}
+.regs button:hover{color:var(--ink)}
+.regs button[aria-current=true]{color:var(--ink);font-weight:700}
+.regs button[aria-current=true]::before{width:58px;background:var(--amber)}
+.map .right{position:relative;z-index:3;display:grid;align-items:center;justify-items:end}
+.card{grid-area:1/1;width:min(100%,26rem);opacity:0;visibility:hidden;transform:translateY(26px);transition:opacity .35s,transform .6s var(--ease),visibility 0s .35s;background:rgba(250,250,248,.82);border-radius:22px;padding:6px 0}
+.card.on{opacity:1;visibility:visible;transform:none;transition:opacity .5s .1s,transform .7s var(--ease) .1s}
+.card .v{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:#9a5a00;background:#fbecd6;border-radius:999px;padding:4px 12px}
+.card .v::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--amber)}
+.card h3{font-size:clamp(36px,3.6vw,60px);margin:14px 0 18px}
+.card p{color:#2b3648}
+.card p+p{margin-top:12px;color:var(--mute);font-size:16px}
+.card .go{display:inline-flex;align-items:center;gap:10px;margin-top:22px;min-height:44px;font-weight:700;text-decoration:none;border-bottom:1.5px solid var(--blue);padding-bottom:2px;color:var(--blue)}
+.card .go svg{width:18px;height:18px;transition:transform .35s var(--ease)} .card .go:hover svg{transform:translateX(5px)}
+.note{font-size:14px;color:var(--mute);max-width:36ch}
+
+/* atendimento */
+.dark{position:relative;z-index:4;background:var(--ink);color:#f3f1ec}
+.first{padding-block:clamp(90px,13vh,160px) clamp(70px,10vh,130px)}
+.first .top{display:grid;grid-template-columns:1.25fr .75fr;gap:5vw;align-items:end;margin-bottom:clamp(44px,7vh,90px)}
+.first .top h2 em{color:#8fb6ff}
+.first .top p{color:#b7c0cd;font-size:19px;max-width:36ch}
+.steps{list-style:none;padding:0;display:grid;gap:26px}
+.step{position:sticky;top:calc(88px + var(--i)*16px);display:grid;grid-template-columns:1.1fr .9fr;min-height:min(70vh,640px);border-radius:26px;overflow:hidden;background:var(--bg2);color:var(--fg)}
+.step .t{padding:clamp(28px,3.6vw,64px);display:flex;flex-direction:column;justify-content:space-between;gap:34px}
+.step .n{font:italic 400 clamp(64px,7vw,120px)/.8 var(--serif);opacity:.9}
+.step h3{font-size:clamp(34px,4vw,66px);margin-bottom:18px}
+.step p,.step dd{font-size:18px;line-height:1.55;max-width:42ch}
+.step dl{display:grid;gap:16px} .step dt{font-weight:700;font-size:18px} .step dd{margin:2px 0 0;opacity:.84}
+.step figure{position:relative;overflow:hidden;min-height:320px;margin:0}
+.step figure img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.s1{--bg2:#1b2d47;--fg:#f3f1ec} .s1 .n{color:var(--amber)}
+.s2{--bg2:#fafaf8;--fg:var(--ink)} .s2 .n{color:var(--blue)}
+.s3{--bg2:var(--blue);--fg:#fff} .s3 .n{color:#ffd7a0}
+
+/* movimento */
+.mov{position:relative;z-index:4;background:var(--bg);padding-block:clamp(100px,15vh,190px) clamp(90px,13vh,170px);overflow:clip}
+.mov .head{display:grid;grid-template-columns:1.25fr .75fr;gap:5vw;align-items:end;margin-bottom:clamp(44px,7vh,90px)}
+.mov .head p{color:var(--mute);font-size:19px;max-width:36ch}
+.mov .row{display:grid;grid-template-columns:1.05fr .9fr 1fr .95fr;gap:clamp(12px,1.4vw,22px);align-items:start}
+.mov figure{position:relative;margin:0;border-radius:22px;overflow:hidden;background:#e9edf2}
+.mov figure:nth-child(1){aspect-ratio:4/5;margin-top:8vh}
+.mov figure:nth-child(2){aspect-ratio:1}
+.mov figure:nth-child(3){aspect-ratio:4/5;margin-top:14vh}
+.mov figure:nth-child(4){aspect-ratio:1;margin-top:3vh}
+.mov img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.mov figure:hover img{transform:scale(1.03)}
+.mov figcaption{position:absolute;left:12px;bottom:12px;background:rgba(250,250,248,.94);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:650}
+.mov .quote{margin-top:clamp(50px,8vh,100px);font:italic 400 clamp(26px,2.6vw,42px)/1.2 var(--serif);letter-spacing:-.02em;max-width:22em}
+.mov .quote b{font-style:normal;font-weight:400;color:var(--blue)}
+
+/* formação */
+.form{position:relative;z-index:4;background:var(--sand);padding-block:clamp(100px,15vh,190px) clamp(70px,10vh,120px);overflow:clip}
+.form .head{display:grid;grid-template-columns:1.2fr .8fr;gap:5vw;align-items:end;margin-bottom:clamp(40px,6vh,80px)}
+.form .head p{color:var(--mute);font-size:19px;max-width:38ch}
+.wide{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:2.05/1}
+.wide img{position:absolute;inset:-8% 0 auto;width:100%;height:116%;object-fit:cover;object-position:50% 40%}
+.wide figcaption{position:absolute;left:clamp(18px,2vw,32px);bottom:clamp(18px,2vw,32px);background:rgba(250,250,248,.94);border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);margin-top:clamp(40px,6vh,80px)}
+.nums div{padding:clamp(26px,3.4vw,54px) 24px clamp(26px,3.4vw,54px) 0}
+.nums div+div{border-left:1px solid var(--line);padding-left:clamp(20px,2.6vw,44px)}
+.nums b{display:block;font:400 clamp(56px,7.4vw,128px)/.9 var(--serif);letter-spacing:-.05em}
+.nums b small{font:italic 400 .34em var(--serif);letter-spacing:-.01em;margin-left:.3em;color:var(--blue)}
+.nums div>span{display:block;margin-top:16px;color:var(--mute);max-width:27ch;line-height:1.45}
+.cred{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,110px);padding-top:clamp(40px,6vh,90px);align-items:center}
+.cred ul{list-style:none;padding:0;border-top:1px solid var(--line)}
+.cred li{display:flex;justify-content:space-between;gap:22px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line);font-size:19px;font-weight:650}
+.cred li span{color:var(--mute);font-size:16px;font-weight:400;text-align:right}
+.mob{position:relative;border-radius:26px;overflow:hidden;min-height:520px;display:flex;align-items:flex-end;background:#eef0f2}
+.mob img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:30% 20%;transition:transform 1s var(--ease)}
+.mob:hover img{transform:scale(1.03)}
+.mob::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(15,28,46,.9) 94%)}
+.mob div{position:relative;z-index:1;padding:clamp(22px,2.4vw,38px);color:#fff}
+.mob h3{font-size:clamp(30px,2.6vw,44px);margin-bottom:12px} .mob p{color:#e3e7ee;max-width:36ch}
+
+/* avaliações */
+.rev{position:relative;z-index:4;background:var(--blue);color:#fff;padding-block:clamp(90px,13vh,170px);overflow:clip}
+.rev .g{display:grid;grid-template-columns:minmax(0,1.05fr) 280px minmax(0,1fr);gap:4vw;align-items:center}
+.rev .n{font:400 clamp(130px,21vw,380px)/.78 var(--serif);letter-spacing:-.07em;margin-left:-.05em}
+.rev .n+p{font:400 clamp(24px,2.1vw,34px)/1.2 var(--serif);letter-spacing:-.02em;margin:clamp(44px,5.4vw,96px) 0 22px;max-width:16em}
+.rev svg.bars{width:100%;height:min(74vh,700px);overflow:visible;display:block}
+.rev blockquote{padding:26px 0;border-top:1.5px solid rgba(255,255,255,.35);font:400 clamp(20px,1.55vw,26px)/1.36 var(--serif);letter-spacing:-.012em}
+.rev blockquote footer{margin-top:12px;font:400 15px var(--sans);letter-spacing:0;color:#dbe6ff}
+.rev .lk{display:inline-flex;min-height:48px;align-items:center;font-weight:700;text-underline-offset:5px}
+.rev .fine{font-size:14px;padding-top:20px;border-top:1.5px solid rgba(255,255,255,.35);max-width:46ch;color:#dbe6ff}
+
+/* agendar */
+.book{position:relative;padding-block:clamp(110px,17vh,210px) clamp(80px,12vh,150px);min-height:100vh}
+.book .in{position:relative;z-index:3;max-width:760px}
+.book fieldset{border:0;padding:0;margin-top:36px}
+.book legend{font-size:19px;font-weight:700;margin-bottom:14px;padding:0}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.chips span{display:block;padding:12px 20px;min-height:48px;border:1px solid rgba(15,28,46,.25);border-radius:999px;background:rgba(250,250,248,.75);line-height:1.35;transition:background .25s,color .25s,border-color .25s}
+.chips label:hover span{border-color:var(--ink)}
+.chips input:checked+span{background:var(--ink);color:#fff;border-color:var(--ink);font-weight:650}
+.chips input:focus-visible+span{outline:2px solid var(--blue);outline-offset:3px}
+.msg{margin:40px 0 22px;padding:20px 24px;border-radius:20px 20px 20px 4px;background:#e4ecfb;max-width:560px;line-height:1.5}
+.msg b{display:block;font-size:14px;font-weight:500;color:var(--mute);margin-bottom:6px}
+.book .fine{font-size:15px;color:var(--mute);margin-top:22px}
+
+footer.end{position:relative;z-index:4;background:var(--ink);color:#b7c0cd;padding:clamp(50px,7vw,100px) 0 30px;overflow:clip}
+.end .r{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:34px;font-size:16px}
+.end .r b{color:#fff;display:block;font-weight:700;margin-bottom:6px}
+.end a{display:inline-block;padding:9px 0;text-underline-offset:4px}
+.todo{color:#ffc27a}
+.word{font:400 10.6vw/.86 var(--serif);letter-spacing:-.05em;white-space:nowrap;margin:clamp(40px,6vw,90px) 0 24px;color:#f3f1ec}
+.word em{font-style:italic;color:#8fb6ff}
+.end .leg{font-size:13.5px;line-height:1.55;color:#8d97a6;display:grid;grid-template-columns:1fr auto;gap:24px;border-top:1px solid rgba(255,255,255,.14);padding-top:20px}
+.end .leg p{max-width:86ch}
+.bar{display:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+.anim .rv{opacity:0;transform:translateY(34px)}
+
+@media (max-width:1023px){
+  .nav ul{display:none}
+  .rev .g{grid-template-columns:1fr 130px}
+  .rev .quotes{grid-column:1/-1}
+  .cred{grid-template-columns:1fr}
+  .first .top,.form .head{grid-template-columns:1fr;gap:22px}
+  .seal{display:none}
+}
+@media (max-width:1199px) and (min-width:768px){ .hint{bottom:110px;left:auto;right:var(--px)} .rate{background:rgba(255,255,255,.86);padding:4px 16px;border-radius:999px} .card{width:min(100%,20rem)} }
+@media (max-width:767px){
+  body{font-size:16.5px}
+  .nav{padding-block:12px} .nav .btn{display:none}
+  .brand small{display:none}
+  .hero{justify-content:flex-start;padding-top:88px;padding-bottom:0;min-height:max(100svh,640px)}
+  .hero .k{margin-bottom:14px;font-size:12px}
+  .hero h1{font-size:min(13vw,60px);margin-bottom:14px}
+  .lead{font-size:16.5px;max-width:30ch;margin-bottom:0}
+  .portrait{width:min(96vw,48svh,460px);right:-14vw;-webkit-mask:linear-gradient(#000 60%,transparent 97%);mask:linear-gradient(#000 60%,transparent 97%)}
+  .cta{position:absolute;left:var(--px);right:var(--px);bottom:calc(84px + env(safe-area-inset-bottom))}
+  .cta .btn{display:none}
+  .rate{background:rgba(255,255,255,.9);padding:6px 16px;border-radius:999px;box-shadow:0 4px 18px rgba(15,28,46,.12)}
+  .hint{left:auto;right:var(--px);bottom:auto;font-size:13.5px;padding:8px 14px 8px 10px}
+  .hint svg{width:24px;height:24px}
+  .marq{padding:16px 0}
+  .mani{padding-block:14vh 22vh} .mani p{font-size:34px}
+  .map{height:520vh}
+  .map .pin{display:block;padding:78px var(--px) 84px}
+  .map h2{font-size:36px;max-width:7em}
+  .hint{top:calc(var(--lead-b,372px) + 12px)}
+  .map .left{height:auto;gap:14px}
+  .regs button{font-size:15px;min-height:44px;gap:10px} .regs button::before{width:12px} .regs button[aria-current=true]::before{width:28px}
+  .map .left .note{display:none}
+  .map .right{position:absolute;inset:auto 0 0 0;padding:22px var(--px) 92px;align-items:end;justify-items:start;background:linear-gradient(rgba(250,250,248,0),rgba(250,250,248,.94) 18%,var(--bg) 60%);min-height:50svh}
+  .card{background:none}
+  .card h3{font-size:36px;margin:8px 0 10px} .card p{font-size:16px;line-height:1.48} .card p+p{font-size:15px;margin-top:8px} .card .go{margin-top:10px}
+  .step{grid-template-columns:1fr;position:relative;top:0;min-height:0} .step figure{min-height:0;aspect-ratio:5/4;order:-1}
+  .step .t{gap:20px;padding:28px 24px 32px} .step .n{font-size:56px}
+  .mov .head{grid-template-columns:1fr;gap:18px} .mov .row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--px)*-1);padding-inline:var(--px);scroll-padding-inline:var(--px);gap:12px;scrollbar-width:none} .mov .row::-webkit-scrollbar{display:none} .mov figure{flex:0 0 72vw;scroll-snap-align:start;margin-top:0!important}
+  .wide{aspect-ratio:4/3} .wide figcaption{font-size:13.5px;padding:8px 14px}
+  .nums{grid-template-columns:1fr} .nums div{padding:24px 0} .nums div+div{border-left:0;border-top:1px solid var(--line);padding-left:0} .nums b{font-size:68px}
+  .cred li{font-size:17px}
+  .mob{min-height:440px}
+  .rev .g{grid-template-columns:minmax(0,1fr);gap:44px;position:relative} .rev .n{font-size:37vw} .rev .n+p{max-width:9.6em} .rev svg.bars{position:absolute;right:calc(var(--px) - 10px);top:0;width:150px;height:350px}
+  .book{padding-bottom:110px} .book .d2{font-size:44px;max-width:6em}
+  .end .r{grid-template-columns:1fr} .end .leg{grid-template-columns:1fr;gap:10px;padding-bottom:78px}
+  .bar{display:flex;position:fixed;z-index:30;inset:auto 0 0;padding:10px 14px calc(10px + env(safe-area-inset-bottom));transition:transform .4s var(--ease)}
+  .bar.off{transform:translateY(110%)} .bar .btn{box-shadow:0 0 0 2px var(--bg),0 8px 30px rgba(15,28,46,.3)}
+  .bar .btn{flex:1}
+}
+@media (max-height:760px) and (max-width:767px){ .map .pin{padding-top:56px} .map h2{font-size:28px;max-width:9em} .card p+p{display:none} .card h3{font-size:30px} .hero{padding-top:76px} .hero h1{font-size:min(12vw,46px)} }
+@media (max-height:700px) and (min-width:768px){ .hero{padding-top:80px;padding-bottom:26px} .hero h1{font-size:min(8vw,13vh)} .lead{margin-bottom:18px} .regs button{min-height:40px;font-size:16px} .map .left .note{display:none} }
+@media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} .hint{display:none} *{animation:none!important;transition-duration:.01ms!important} }
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<canvas id="spine" aria-hidden="true"></canvas>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#topo" aria-label="André Freitas, início">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 8 13 56h9.500l9.500-25 9.500 25H51z" fill="#1b5fd0"/><path d="M5 42c11 9 41 9 54-7" fill="none" stroke="#e59a2f" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="1 6"/></svg>
+    <span>André Freitas<small>Fisioterapeuta osteopata</small></span>
+  </a>
+  <nav aria-label="Principal"><ul>
+    <li><a href="#mapa">Onde dói</a></li><li><a href="#atendimento">Atendimento</a></li><li><a href="#movimento">Movimento</a></li><li><a href="#formacao">Formação</a></li><li><a href="#avaliacoes">Avaliações</a></li>
+  </ul></nav>
+  <a class="btn s" data-wa="Olá, André! Vim pelo site e quero agendar uma consulta.">Agendar consulta</a>
+</header>
+
+<main id="conteudo">
+<section class="hero" id="topo" data-s="hero">
+  <div class="portrait"><img src="img/andre-azul.jpg" width="1176" height="1176" alt="André Freitas, fisioterapeuta, de camisa azul, sorrindo em frente a uma parede branca com letras manuscritas" fetchpriority="high"></div>
+  <div class="seal" aria-hidden="true">
+    <svg viewBox="0 0 100 100"><defs><path id="cir" d="M50 50m-41 0a41 41 0 1 1 82 0a41 41 0 1 1-82 0"/></defs><text><textPath href="#cir">Hérnia de disco · Osteopatia · Largo do Machado ·</textPath></text></svg>
+    <span class="c">5,0</span>
+  </div>
+  <p class="k">Osteopatia e fisioterapia · Largo do Machado</p>
+  <h1 aria-label="Seu corpo de volta ao movimento.">
+    <span class="l" aria-hidden="true"><span>Seu corpo</span></span>
+    <span class="l" aria-hidden="true"><span>de volta ao</span></span>
+    <span class="l" aria-hidden="true"><span><em class="eq" id="eq">movimento.</em></span></span>
+  </h1>
+  <p class="lead">Tratamento de hérnia de disco e dor na coluna com André Freitas, fisioterapeuta há mais de 20 anos e osteopata formado pela Escuela de Osteopatia de Madrid.</p>
+  <div class="cta">
+    <a class="btn" data-wa="Olá, André! Vim pelo site e quero agendar uma consulta."><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2Zm0 18.200a8.200 8.200 0 0 1-4.200-1.150l-.3-.18-2.970.78.8-2.890-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.130c-.25-.12-1.460-.72-1.680-.8-.23-.08-.4-.12-.56.13-.16.24-.64.8-.78.96-.15.16-.29.18-.53.06-.25-.12-1.040-.38-1.980-1.220a7.400 7.400 0 0 1-1.370-1.710c-.14-.24 0-.37.11-.5.11-.1.25-.28.37-.42.12-.15.16-.25.24-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.340-.76-1.840-.2-.48-.4-.41-.56-.42h-.48c-.16 0-.43.06-.65.31-.23.24-.86.84-.86 2.050s.88 2.380 1 2.540c.12.17 1.730 2.640 4.200 3.700.59.26 1.040.4 1.400.52.59.18 1.120.16 1.540.1.47-.07 1.460-.6 1.660-1.170.2-.58.2-1.070.15-1.170-.06-.11-.23-.17-.48-.29Z"/></svg>Agendar pelo WhatsApp</a>
+    <a class="rate" href="https://www.google.com/maps/search/?api=1&query=Dr.%20Andr%C3%A9%20Freitas%20Osteopatia%20Largo%20do%20Machado" target="_blank" rel="noopener"><b>5,0</b><span class="st" aria-hidden="true">★★★★★</span><span>103 avaliações no Google</span></a>
+  </div>
+  <div class="hint" id="hint" aria-hidden="true">
+    <svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="1.800" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9 2.500 15 8 21M22 9l5.500 6L22 21M3 15h24"/></svg>
+    <span>Puxe a coluna e solte<em>Agora: <b id="state">voltando ao eixo</b></em></span>
+  </div>
+</section>
+
+<div class="marq" aria-label="Técnicas: osteopatia estrutural, RPG, crochetagem, mobilização neural, osteopatia visceral, craniossacral">
+  <div class="tr" aria-hidden="true"><span>Osteopatia estrutural</span><span>RPG</span><span>Crochetagem</span><span>Mobilização neural</span><span>Osteopatia visceral</span><span>Craniossacral</span><span>Osteopatia estrutural</span><span>RPG</span><span>Crochetagem</span><span>Mobilização neural</span><span>Osteopatia visceral</span><span>Craniossacral</span></div>
+</div>
+
+<section class="mani wrap" data-s="mani">
+  <p id="lit">Seu corpo fala o tempo todo. Às vezes, aquela dor no pescoço não é “tensão”, é um pedido de ajuste.<span class="by">André Freitas, no Instagram</span></p>
+</section>
+
+<section class="map" id="mapa" data-s="map" aria-label="Onde dói">
+  <div class="pin">
+    <div class="left">
+      <h2 class="d2">Onde a dor <em>aperta?</em></h2>
+      <ul class="regs" id="regs">
+        <li><button type="button">Cervical</button></li>
+        <li><button type="button">Torácica e ombro</button></li>
+        <li><button type="button">Lombar</button></li>
+        <li><button type="button">Ciático</button></li>
+        <li><button type="button">Pelve e gestação</button></li>
+      </ul>
+      <p class="note">O disco em laranja mostra onde a hérnia costuma aparecer em cada região. O que pode ser tratado, e como, depende da avaliação de cada pessoa.</p>
+    </div>
+    <div class="right" id="cards" aria-live="polite">
+      <article class="card"><p class="v">Disco entre C5 e C6</p><h3>Cervical</h3><p>Pescoço travado, trapézio sempre duro, formigamento que desce pelo braço até a mão.</p><p>A avaliação inclui a postura no trabalho: cotovelo a 90° e antebraço apoiado já aliviam o trapézio.</p><a class="go" data-wa="Olá, André! Vim pelo site. Minha dor é na cervical e quero agendar uma avaliação.">Falar sobre a cervical</a></article>
+      <article class="card"><p class="v">Disco entre T7 e T8</p><h3>Torácica e ombro</h3><p>Dor entre as escápulas, ombro que não sobe por inteiro, sensação de não conseguir respirar fundo.</p><p>Costelas, diafragma e ombro são avaliados juntos com a coluna.</p><a class="go" data-wa="Olá, André! Vim pelo site. Minha dor é nas costas, perto do ombro, e quero agendar uma avaliação.">Falar sobre a torácica</a></article>
+      <article class="card"><p class="v">Disco entre L4 e L5</p><h3>Lombar</h3><p>Coluna que trava ao levantar da cama, dor para ficar sentado muito tempo, hérnia de disco já diagnosticada.</p><p>Leve seus exames de imagem: eles entram na avaliação junto com os testes manuais.</p><a class="go" data-wa="Olá, André! Vim pelo site. Minha dor é na lombar e quero agendar uma avaliação.">Falar sobre a lombar</a></article>
+      <article class="card"><p class="v">Disco entre L5 e S1</p><h3>Ciático</h3><p>Dor que desce pela nádega e pela perna, às vezes com formigamento no pé.</p><p>A mobilização neural trabalha o nervo ciático junto com a coluna e o quadril.</p><a class="go" data-wa="Olá, André! Vim pelo site. Sinto dor no ciático e quero agendar uma avaliação.">Falar sobre o ciático</a></article>
+      <article class="card"><p class="v">Sacro e pelve</p><h3>Pelve e gestação</h3><p>Dor pélvica, quadril, e o acompanhamento com osteopatia durante a gravidez e na preparação para o parto.</p><p>A base da coluna liga o tronco às pernas, e a avaliação segue essa ligação.</p><a class="go" data-wa="Olá, André! Vim pelo site. Quero agendar uma avaliação para dor na pelve ou acompanhamento na gestação.">Falar sobre a pelve</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="dark first" id="atendimento" data-s="off">
+  <div class="wrap">
+    <div class="top">
+      <h2 class="d2 rv">Como é a <em>consulta</em></h2>
+      <p class="rv">No consultório do Largo do Machado, com hora marcada. A primeira consulta já termina com tratamento e orientação para casa.</p>
+    </div>
+    <ol class="steps">
+      <li class="step s1" style="--i:0"><div class="t"><span class="n">01</span><div><h3>Escuta</h3><p>Antes de qualquer técnica, a história: quando a dor começou, o que piora, o que melhora, exames, cirurgias, rotina de trabalho e de treino.</p></div></div>
+        <figure><img src="img/mesa.jpg" style="object-position:62% 55%" width="588" height="772" alt="André Freitas sentado à mesa do consultório, com prateleiras de madeira iluminadas ao fundo" loading="lazy"></figure></li>
+      <li class="step s2" style="--i:1"><div class="t"><span class="n">02</span><div><h3>Avaliação</h3><dl><div><dt>Postura</dt><dd>Como o corpo se organiza em pé, sentado e em movimento.</dd></div><div><dt>Testes de mobilidade</dt><dd>Onde a coluna, o quadril e os tecidos estão travados.</dd></div><div><dt>Palpação osteopática</dt><dd>As mãos procuram a origem, que nem sempre está onde dói.</dd></div></dl></div></div>
+        <figure><img src="img/sala.jpg" width="588" height="772" alt="Sala de atendimento com mesa de madeira, duas cadeiras e uma mandala da árvore da vida na parede" loading="lazy"></figure></li>
+      <li class="step s3" style="--i:2"><div class="t"><span class="n">03</span><div><h3>Tratamento</h3><p>Técnicas manuais combinadas conforme o que a avaliação mostrou: osteopatia estrutural, RPG, crochetagem e mobilização neural. Você sai com orientações para o dia a dia.</p></div></div>
+        <figure><img src="img/tratamento.jpg" style="object-position:60% 50%" width="588" height="772" alt="André Freitas mobilizando o braço de um paciente sentado na maca, no consultório do Largo do Machado" loading="lazy"></figure></li>
+    </ol>
+  </div>
+</section>
+
+<section class="mov" id="movimento" data-s="off">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2 rv">Movimento não é só o que ele trata. <em>É como ele vive.</em></h2>
+      <p class="rv">Corrida no Aterro, parada de mão, montanha, cachoeira. Quem chega com dor encontra alguém que sabe o valor de um corpo que se mexe.</p>
+    </div>
+    <div class="row">
+      <figure><img src="img/corrida.jpg" width="627" height="772" alt="André Freitas correndo no Aterro do Flamengo, com o Pão de Açúcar ao fundo" loading="lazy"><figcaption>Aterro do Flamengo</figcaption></figure>
+      <figure><img src="img/parada.jpg" width="595" height="595" alt="André Freitas fazendo parada de cabeça num deck de madeira no meio da mata" loading="lazy"><figcaption>Equilíbrio</figcaption></figure>
+      <figure><img src="img/salto.jpg" width="626" height="626" alt="André Freitas saltando com um chute no ar no alto de uma montanha" loading="lazy"><figcaption>No alto</figcaption></figure>
+      <figure><img src="img/cachoeira.jpg" width="833" height="772" alt="André Freitas meditando sentado em frente a uma cachoeira" loading="lazy"><figcaption>Pausa</figcaption></figure>
+    </div>
+    <p class="quote rv">O objetivo do tratamento é o mesmo da bio dele: <b>recuperar movimento e qualidade de vida.</b></p>
+  </div>
+</section>
+
+<section class="form" id="formacao" data-s="off">
+  <div class="wrap">
+    <div class="head">
+      <h2 class="d2 rv">Mais de 20 anos <em>cuidando de coluna</em></h2>
+      <p class="rv">André é fisioterapeuta há mais de duas décadas e osteopata pela Escuela de Osteopatia de Madrid. Hoje também passa o que aprendeu adiante, como monitor em seminários de osteopatia.</p>
+    </div>
+    <figure class="wide rv"><img src="img/aula.jpg" width="1176" height="1000" alt="André Freitas segurando uma peça anatômica de osso enquanto explica uma técnica para uma turma de fisioterapeutas" loading="lazy"><figcaption>Seminário de osteopatia sobre joelho e quadril</figcaption></figure>
+    <div class="nums">
+      <div><b>+<span class="ct" data-n="20">20</span><small>anos</small></b><span>de fisioterapia, com especialização em osteopatia.</span></div>
+      <div><b><span class="ct" data-n="103">103</span></b><span>avaliações no Google, com nota 5,0.</span></div>
+      <div><b><span class="ct" data-n="6">6</span><small>técnicas</small></b><span>manuais que podem entrar no mesmo plano de tratamento.</span></div>
+    </div>
+    <div class="cred">
+      <ul class="rv">
+        <li>Osteopatia<span>Escuela de Osteopatia de Madrid</span></li>
+        <li>Osteopatia estrutural e visceral<span>Formação</span></li>
+        <li>Osteopatia craniossacral<span>Formação</span></li>
+        <li>RPG<span>Reeducação Postural Global</span></li>
+        <li>Crochetagem<span>Formação</span></li>
+        <li>Mobilização neural<span>Neurodinâmica</span></li>
+      </ul>
+      <div class="mob rv"><img src="img/andre-rosa.jpg" width="1176" height="1176" alt="André Freitas de camisa rosa, sorrindo" loading="lazy"><div><h3>Uma técnica só não basta</h3><p>Cada corpo pede uma combinação diferente. A avaliação decide o que entra no plano, e o plano muda conforme você evolui.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="rev" id="avaliacoes" data-s="off">
+  <div class="wrap g">
+    <div>
+      <p class="n" aria-hidden="true">5,0</p>
+      <p><span class="sr">Nota 5,0. </span>103 avaliações no Google. Cada vértebra desta coluna é uma delas.</p>
+      <a class="lk" href="https://www.google.com/maps/search/?api=1&query=Dr.%20Andr%C3%A9%20Freitas%20Osteopatia%20Largo%20do%20Machado" target="_blank" rel="noopener">Ler todas no Google</a>
+    </div>
+    <svg class="bars" id="bars" viewBox="0 0 300 700" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+    <div class="quotes">
+      <blockquote>“Procurei o atendimento por causa de dores na coluna, hérnia de disco e tensão cervical […] realiza uma avaliação completa, explica cada etapa do tratamento.”<footer>Avaliação pública no Google</footer></blockquote>
+      <blockquote>“Identificou a causa do meu problema já na primeira consulta.”<footer>Avaliação pública no Google</footer></blockquote>
+      <blockquote>“Sou sua cliente já há alguns anos pois tenho total confiança em sua técnica e expertise.”<footer>Avaliação pública no Google</footer></blockquote>
+      <p class="fine">Trechos sem identificação do paciente. Cada caso é único e nenhum relato é promessa de resultado.</p>
+    </div>
+  </div>
+</section>
+
+<section class="book wrap" id="agendar" data-s="book">
+  <div class="in">
+    <h2 class="d2">Conta pra ele onde <em>começou.</em></h2>
+    <form id="f">
+      <fieldset><legend>Onde dói?</legend><div class="chips">
+        <label><input type="checkbox" name="o" value="lombar"><span>Lombar</span></label><label><input type="checkbox" name="o" value="cervical"><span>Cervical</span></label><label><input type="checkbox" name="o" value="ciático"><span>Ciático</span></label><label><input type="checkbox" name="o" value="ombro"><span>Ombro</span></label><label><input type="checkbox" name="o" value="quadril ou pelve"><span>Quadril ou pelve</span></label><label><input type="checkbox" name="o" value="acompanhamento na gestação"><span>Gestação</span></label><label><input type="checkbox" name="o" value="outra região"><span>Outro</span></label>
+      </div></fieldset>
+      <fieldset><legend>Já tem diagnóstico de hérnia de disco?</legend><div class="chips">
+        <label><input type="radio" name="h" value="Já tenho diagnóstico de hérnia de disco"><span>Sim, tenho exame</span></label><label><input type="radio" name="h" value="Ainda não tenho diagnóstico"><span>Ainda não</span></label>
+      </div></fieldset>
+      <fieldset><legend>Há quanto tempo?</legend><div class="chips">
+        <label><input type="radio" name="t" value="Começou há poucos dias"><span>Poucos dias</span></label><label><input type="radio" name="t" value="Começou há algumas semanas"><span>Semanas</span></label><label><input type="radio" name="t" value="Já faz meses"><span>Meses</span></label><label><input type="radio" name="t" value="Já faz mais de um ano"><span>Mais de um ano</span></label>
+      </div></fieldset>
+      <p class="msg" aria-live="polite"><b>Sua mensagem</b><span id="m">Olá, André! Vim pelo site e quero agendar uma consulta.</span></p>
+      <a class="btn" id="send" data-wa="Olá, André! Vim pelo site e quero agendar uma consulta.">Enviar pelo WhatsApp</a>
+    </form>
+    <p class="fine">Largo do Machado, Catete, Rio de Janeiro. Atendimento particular, com horário combinado pelo WhatsApp (21) 98754-8480.</p>
+  </div>
+</section>
+</main>
+
+<footer class="end">
+  <div class="wrap">
+    <div class="r">
+      <div><b>André Freitas</b>Fisioterapeuta osteopata<br>CREFITO 056404-F</div>
+      <div><b>Consultório</b>Largo do Machado, 21, sala 413<br>Catete, Rio de Janeiro<br><span class="todo">Horários a confirmar</span></div>
+      <div><b>Contato</b><a data-wa="Olá, André! Vim pelo site e quero agendar uma consulta.">WhatsApp (21) 98754-8480</a><br><a href="https://www.instagram.com/dr.andrefreitas_/" target="_blank" rel="noopener">@dr.andrefreitas_</a></div>
+    </div>
+    <div class="word" aria-hidden="true">André <em>Freitas</em></div>
+    <div class="leg"><p>As informações deste site não substituem a avaliação presencial. Retratos: @geophotofilm. Demais imagens do acervo de André Freitas. Coluna 3D modelada para este site, de caráter ilustrativo.</p><p>Prévia por FC Design</p></div>
+  </div>
+</footer>
+<div class="bar"><a class="btn" data-wa="Olá, André! Vim pelo site e quero agendar uma consulta.">Agendar pelo WhatsApp</a></div>
+
+<script type="module" src="spine/spine.js"></script>
+<script>
+(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
+  var root = document.documentElement, reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var wa = function (t) { return 'https://wa.me/5521987548480?text=' + encodeURIComponent(t); };
+  $$('[data-wa]').forEach(function (a) { a.href = wa(a.dataset.wa); a.target = '_blank'; a.rel = 'noopener'; });
+  $$('.card .go').forEach(function (a) { a.insertAdjacentHTML('beforeend', '<svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9h13M10 4l5 5-5 5"/></svg>'); });
+
+  /* letras de "movimento" acompanham a coluna */
+  var eq = $('#eq'), letters; eq.innerHTML = eq.textContent.split('').map(function (c) { return '<i>' + c + '</i>'; }).join(''); letters = $$('i', eq);
+  /* palavras do manifesto */
+  var lit = $('#lit'), by = $('.by', lit), txt = lit.firstChild.textContent.trim(); lit.firstChild.remove();
+  by.insertAdjacentHTML('beforebegin', txt.split(/\s+/).map(function (w) { return '<span class="w' + (/ajuste/.test(w) ? ' it' : '') + '">' + w + '</span>'; }).join(' '));
+
+  /* 103 vértebras, uma por avaliação */
+  var bars = $('#bars'), NS = 'http://www.w3.org/2000/svg', B = [], NB = 103;
+  for (var i = 0; i < NB; i++) {
+    var t = i / (NB - 1), sac = t > .88 ? (t - .88) / .12 : 0, w = (26 + 92 * Math.pow(t, .75)) * (1 - sac * .8), y = 6 + t * 688, x = 138 + Math.sin(t * Math.PI * 2 - .5) * 46 * (.5 + .5 * t) + sac * 34;
+    var r = document.createElementNS(NS, 'g'), a1 = document.createElementNS(NS, 'path'), a2 = document.createElementNS(NS, 'path'), pr = 14 + 26 * Math.sin(t * Math.PI), dy = 10 * Math.sin(t * Math.PI);
+    a1.setAttribute('d', 'M' + (x - w / 2) + ' ' + y + 'h' + w); a2.setAttribute('d', 'M' + (x + w / 2 + 7) + ' ' + y + 'l' + pr * (1 - sac) + ' ' + dy);
+    a1.setAttribute('stroke-width', 3); a2.setAttribute('stroke-width', 1.8); r.setAttribute('stroke', i === 78 || i === 84 ? '#ffb24d' : '#ffffff'); r.setAttribute('stroke-linecap', 'round'); r.setAttribute('fill', 'none'); r.appendChild(a1); if (sac < .9) r.appendChild(a2);
+    bars.appendChild(r); B.push(r);
+  }
+
+  /* compositor da mensagem */
+  var f = $('#f'), m = $('#m'), send = $('#send');
+  f.addEventListener('change', function () {
+    var o = $$('input[name=o]:checked', f).map(function (n) { return n.value; }), tt = $('input[name=t]:checked', f), hh = $('input[name=h]:checked', f);
+    var l = o.length > 1 ? o.slice(0, -1).join(', ') + ' e ' + o[o.length - 1] : o[0];
+    var s = 'Olá, André! Vim pelo site.' + (l ? ' Minha dor é em: ' + l + '.' : '') + (tt ? ' ' + tt.value + '.' : '') + (hh ? ' ' + hh.value + '.' : '') + ' Quero agendar uma consulta.';
+    m.textContent = s; send.href = wa(s);
+  });
+  f.addEventListener('submit', function (e) { e.preventDefault(); send.click(); });
+
+  /* direção da coluna 3D por trecho da página */
+  var secs = $$('[data-s]'), map = $('#mapa'), cards = $$('.card'), btns = $$('#regs button'), step = -1, NC = cards.length;
+  /* cervical, torácica, lombar, ciático, pelve; o índice do disco segue a ordem das vértebras de baixo pra cima */
+  var FOCUS = [.86, .6, .25, .13, .08], YAW = [-2.3, -2.5, -.8, -2.55, -2.7], SIZE = [2.7, 1.8, 2.2, 2.5, 2.2], REGION = [3, 2, 1, 1, 0], DISC = [20, 11, 2, 1, -1];
+  function setStep(k) {
+    if (k === step) return; step = k;
+    cards.forEach(function (c, i) { c.classList.toggle('on', i === k); });
+    btns.forEach(function (b, i) { b.setAttribute('aria-current', i === k ? 'true' : 'false'); });
+    var s = window.__spine; if (s && s.ready && !reduce) s.kick(k % 2 ? 2.5 : -2.5);
+  }
+  btns.forEach(function (b, i) { b.addEventListener('click', function () { var r = map.getBoundingClientRect(), top = r.top + scrollY, h = map.offsetHeight - innerHeight; scrollTo({ top: top + h * ((i + .5) / NC), behavior: reduce ? 'auto' : 'smooth' }); }); });
+  setStep(0);
+  function heroBox() { root.style.setProperty('--lead-b', $('.lead').offsetTop + $('.lead').offsetHeight + 'px'); var t = $('.lead').getBoundingClientRect().bottom + scrollY + 18, b = innerHeight - 104, h = Math.max(220, b - t); return { s: h / innerHeight, y: 1 - 2 * (t + h / 2) / innerHeight }; }
+  var bar = $('.bar'), book = $('#agendar');
+  var lastY = scrollY, nav = $('#nav');
+  function drive() {
+    var s = window.__spine, mid = innerHeight * .55, cur = secs[0], mob = innerWidth < 768, tab = innerWidth < 1200;
+    secs.forEach(function (n) { if (n.getBoundingClientRect().top <= mid) cur = n; });
+    var rc = cur.getBoundingClientRect(), p = Math.max(0, Math.min(1, -rc.top / Math.max(1, rc.height - innerHeight)));
+    if (cur === map) setStep(Math.min(NC - 1, Math.floor(p * NC)));
+    if (s) {
+      var a = cur.dataset.s;
+      if (a === 'hero') { var hb = heroBox(); var q = Math.max(0, Math.min(1, -rc.top / innerHeight)); s.set(mob ? { x: -.5, y: hb.y, size: hb.s, yaw: -.95, focus: .5, alpha: 1, region: -1, tilt: 0, disc: -1 } : { x: tab ? .02 : .06, y: -.06, size: .86, yaw: -1.0 - q * .6, focus: .5, alpha: 1, region: -1, tilt: 0, disc: -1 }); }
+      else if (a === 'mani') s.set(mob ? { x: .62, y: 0, size: 1.15, yaw: -2.4 - p, focus: .62 - p * .25, alpha: .45, region: -1, tilt: 0, disc: -1 } : { x: .62, y: 0, size: 1.5, yaw: -2.2 - p * 1.1, focus: .66 - p * .3, alpha: 1, region: -1, tilt: -.1, disc: -1 });
+      else if (a === 'map') { var k = step; s.set(mob ? { x: .5, y: .32, size: SIZE[k] * .62, yaw: YAW[k], focus: FOCUS[k], alpha: 1, region: REGION[k], tilt: 0, disc: DISC[k] } : { x: (tab ? -.02 : .06) - (k === 4 ? .13 : 0), y: 0, size: SIZE[k] * (tab ? .72 * Math.min(1, innerWidth / innerHeight * 1.1) : 1), yaw: YAW[k], focus: FOCUS[k], alpha: 1, region: REGION[k], tilt: .06, disc: DISC[k] }); }
+      else if (a === 'book') s.set(mob ? { x: .7, y: .1, size: 1, yaw: -.9, focus: .5, alpha: .3, region: -1, tilt: 0, disc: -1 } : { x: .56, y: -.02, size: .94, yaw: -.9, focus: .5, alpha: 1, region: -1, tilt: 0, disc: -1 });
+      else s.set({ alpha: 0, region: -1, disc: -1 });
+      if (cur !== map) s.S.region = -1;
+    }
+    if (scrollY < 80 || scrollY < lastY - 4) nav.classList.remove('up'); else if (scrollY > lastY + 4) nav.classList.add('up');
+    bar.classList.toggle('off', book.getBoundingClientRect().top < innerHeight * .75);
+    nav.classList.toggle('bg', scrollY > 80); lastY = scrollY;
+  }
+  addEventListener('scroll', drive, { passive: true }); addEventListener('resize', drive); addEventListener('spine:ready', function () { drive(); var s = window.__spine; s.jump(Object.assign({}, s.S)); s.cur.alpha = 0; drive(); });
+  drive();
+
+  /* assinatura do rodapé na largura exata */
+  var word = $('.word'), fit = function () { var w = word.parentNode.clientWidth - 2 * parseFloat(getComputedStyle(word.parentNode).paddingLeft), rg = document.createRange(); rg.selectNodeContents(word); var now = rg.getBoundingClientRect().width; if (now) word.style.fontSize = parseFloat(getComputedStyle(word).fontSize) * w / now + 'px'; };
+  addEventListener('resize', fit); if (document.fonts) document.fonts.ready.then(fit); fit();
+
+  /* estado ao vivo */
+  var st = $('#state'), hint = $('#hint'), was = '', held = false;
+  addEventListener('spine:grab', function () { held = true; }); addEventListener('spine:drop', function () { held = false; });
+  if (!reduce) (function tick() {
+    var s = window.__spine, d = s && s.ready ? s.dev : 0;
+    if (scrollY < innerHeight) {
+      letters.forEach(function (n, i) { var k = Math.sin(i * 1.7 + .6); n.style.transform = d < .03 ? '' : 'translateY(' + (k * d * .012).toFixed(3) + 'em) rotate(' + (k * Math.min(d, 7) * 1.9).toFixed(2) + 'deg)'; });
+      var now = held ? 'fora do eixo' : d > .7 ? 'voltando ao eixo' : 'no eixo';
+      if (now !== was) { was = now; st.textContent = now; hint.classList.toggle('off', held); }
+    }
+    requestAnimationFrame(tick);
+  })();
+
+  /* entradas e rolagem */
+  addEventListener('DOMContentLoaded', function () {
+    if (!window.gsap || !window.ScrollTrigger) { root.classList.remove('anim'); window.__ok = 1; return; }
+    window.__ok = 1; if (!root.classList.contains('anim')) return;
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.from('.hero h1 .l > span', { yPercent: 115, duration: 1.15, ease: 'expo.out', stagger: .09, delay: .1 });
+    gsap.from('.portrait img', { y: 70, scale: 1.05, opacity: 0, duration: 1.5, ease: 'expo.out', delay: .15, transformOrigin: '50% 100%' });
+    gsap.from('.hero .k,.lead,.cta > *,.seal', { y: 24, opacity: 0, duration: .9, ease: 'power3.out', stagger: .08, delay: .55, clearProps: 'transform,opacity' });
+    gsap.to('.portrait img', { yPercent: 8, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    gsap.to('.hero h1', { y: -70, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
+    gsap.to('.mani .w', { color: '#0f1c2e', stagger: .1, ease: 'none', scrollTrigger: { trigger: '#lit', start: 'top 78%', end: 'top 12%', scrub: .4 } });
+    $$('.rv').forEach(function (n) { gsap.to(n, { opacity: 1, y: 0, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: n, start: 'top 88%' } }); });
+    $$('.step figure img').forEach(function (n) { gsap.fromTo(n, { scale: 1.12 }, { scale: 1, ease: 'none', scrollTrigger: { trigger: n.parentNode, start: 'top bottom', end: 'center center', scrub: true } }); });
+    if (innerWidth > 767) $$('.mov figure').forEach(function (n, i) { gsap.fromTo(n, { y: [60, 20, 90, 40][i] }, { y: -[30, 50, 10, 40][i], ease: 'none', scrollTrigger: { trigger: '.mov .row', start: 'top bottom', end: 'bottom top', scrub: true } }); });
+    gsap.to('.wide img', { yPercent: 7, ease: 'none', scrollTrigger: { trigger: '.wide', start: 'top bottom', end: 'bottom top', scrub: true } });
+    $$('.ct').forEach(function (n) { var o = { v: 0 }, to = +n.dataset.n; gsap.to(o, { v: to, duration: 1.5, ease: 'power3.out', onUpdate: function () { n.textContent = Math.round(o.v); }, scrollTrigger: { trigger: n, start: 'top 90%' } }); });
+    gsap.from(B, { x: function (i) { return Math.sin(i * 12.9) * 260; }, rotation: function (i) { return Math.sin(i * 7.3) * 70; }, opacity: 0, transformOrigin: '50% 50%', duration: 1.3, ease: 'expo.out', stagger: { each: .008, from: 'end' }, scrollTrigger: { trigger: '#bars', start: 'top 78%' } });
+    gsap.from('.rev .n', { yPercent: 30, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: '.rev', start: 'top 65%' } });
+    gsap.from('.word', { yPercent: 45, ease: 'none', scrollTrigger: { trigger: '.end', start: 'top bottom', end: 'bottom bottom', scrub: true } });
+    document.fonts && document.fonts.ready.then(function () { ScrollTrigger.refresh(); drive(); });
+  });
+})();
+</script>
+</body>
+</html>
