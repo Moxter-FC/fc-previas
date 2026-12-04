@@ -1,0 +1,581 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dr. Vinicius Sá · Osteopata na Tijuca · Oficina da Postura</title>
+<meta name="description" content="Osteopatia e fisioterapia na Tijuca, Rio de Janeiro, com o Dr. Vinicius Sá, osteopata D.O. e docente da Escola de Osteopatía de Madrid. Dor nas costas, articulações, cefaleias e lesões esportivas.">
+<meta name="theme-color" content="#314B79">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dr. Vinicius Sá · Osteopata na Tijuca">
+<meta property="og:description" content="Osteopatia para dor nas costas, articulações, cefaleias e lesões esportivas. Rua Conde de Bonfim, Tijuca.">
+<meta property="og:image" content="https://moxter-fc.github.io/fc-previas/vinicius-sa/img/share.jpg">
+<link rel="icon" href="img/logo.png">
+<script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("js");setTimeout(function(){if(!window.gsap)document.documentElement.classList.remove("js")},5000)}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/vinicius-coluna.jpg">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha384-g4NTh/Iv5PPU4xPyhEWqPcwtNXOvdaDI8LLnyYfyNZOjKJeYQyjzQ9X5275eBjpt" crossorigin="anonymous"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha384-Z3REaz79l2IaAZqJsSABtTbhjgOUYyV3p90XNnAPCSHg3EMTz1fouunq9WZRtj3d" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Physiotherapy","name":"Oficina da Postura - Dr. Vinicius Sá","telephone":"+5521979178281","address":{"@type":"PostalAddress","streetAddress":"Rua Conde de Bonfim, 255, sala 903","addressLocality":"Rio de Janeiro","addressRegion":"RJ","postalCode":"20520-053","addressCountry":"BR"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"102"},"sameAs":["https://www.instagram.com/vinipaesa/"]}
+</script>
+<style>
+:root{
+  --navy:#314B79; --navy-d:#13223D; --navy-2:#1d3157; --blue:#416AB4; --blue-l:#5E84C8;
+  --ink:#242424; --mute:#5b6473; --line:#e2e6ee; --grey:#f1f3f7; --white:#fff;
+  --head:"Plus Jakarta Sans",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1); --px:clamp(20px,5vw,72px); --max:1240px; --r:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.65 var(--body);color:var(--ink);background:var(--white);overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:var(--head);line-height:1.1;letter-spacing:-.02em;margin:0;color:var(--navy-d)}
+p{margin:0}
+.wrap{max-width:var(--max);margin:0 auto;padding-inline:var(--px)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--navy);color:#fff;padding:10px 16px;border-radius:8px;z-index:100}
+.skip:focus{left:8px}
+:focus-visible{outline:3px solid var(--blue-l);outline-offset:3px;border-radius:6px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 16px/1 var(--head);text-decoration:none;padding:17px 26px;border-radius:999px;border:0;cursor:pointer;transition:transform .35s var(--ease),background .3s,box-shadow .35s var(--ease)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primary{background:var(--navy);color:#fff;box-shadow:0 10px 24px -12px rgba(19,34,61,.6)}
+.btn-primary:hover{background:var(--blue);transform:translateY(-2px);box-shadow:0 16px 30px -14px rgba(19,34,61,.7)}
+.btn-ghost{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--line)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 2px var(--navy);transform:translateY(-2px)}
+.btn-white{background:#fff;color:var(--navy-d)}
+.btn-white:hover{background:#e8eefa;transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+
+/* header */
+.top{position:fixed;inset:0 0 auto;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+.top.scrolled{border-color:var(--line);box-shadow:0 8px 30px -22px rgba(19,34,61,.5)}
+.top .wrap{display:flex;align-items:center;gap:18px;height:78px}
+.top .btn,.brand span{white-space:nowrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{width:40px;height:40px}
+.brand b{display:block;font:800 17px/1.1 var(--head);color:var(--navy-d)}
+.brand small{display:block;font:500 12.5px/1.2 var(--body);color:var(--mute);letter-spacing:.02em}
+.nav{display:flex;gap:4px;margin-left:auto}
+.nav a{white-space:nowrap;font:600 15px/1 var(--head);text-decoration:none;color:var(--navy-d);padding:10px 12px;border-radius:999px;position:relative}
+.nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:5px;height:2px;background:var(--blue);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav a:hover::after,.nav a.on::after{transform:scaleX(1)}
+.social{display:flex;gap:6px}
+.social a{width:40px;height:40px;display:grid;place-items:center;border-radius:50%;color:var(--navy);transition:background .3s,color .3s}
+.social a:hover{background:var(--grey);color:var(--blue)}
+.social svg{width:20px;height:20px}
+.top .btn{padding:13px 20px;font-size:15px}
+.burger{display:none;margin-left:auto;width:46px;height:46px;border:0;border-radius:50%;background:var(--grey);cursor:pointer;place-items:center}
+.burger span{display:block;width:20px;height:2px;background:var(--navy-d);margin:4px auto;transition:transform .3s var(--ease),opacity .2s}
+.progress{position:absolute;left:0;bottom:-1px;height:3px;width:100%;background:linear-gradient(90deg,var(--navy),var(--blue-l));transform:scaleX(0);transform-origin:left}
+
+/* hero */
+.hero{padding:clamp(120px,15vh,160px) 0 clamp(60px,9vh,100px);position:relative;overflow:clip}
+.hero::before{content:"";position:absolute;right:-12vw;top:-18vh;width:62vw;height:120%;background:radial-gradient(closest-side,rgba(94,132,200,.16),transparent 70%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,6vw,90px);align-items:center;position:relative}
+.kicker{display:inline-flex;align-items:center;gap:10px;font:700 13px/1.2 var(--head);letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.kicker::before{content:"";width:28px;height:2px;background:currentColor}
+.hero h1{font-size:clamp(42px,4.7vw,70px);font-weight:800;margin:22px 0 8px;white-space:nowrap}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block}
+.hero .role{font:600 clamp(22px,2.2vw,30px)/1.2 var(--head);color:var(--blue);margin-bottom:24px}
+.hero .lead{font-size:clamp(17px,1.35vw,20px);color:var(--mute);max-width:33em;margin-bottom:34px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}
+.rating{display:inline-flex;align-items:center;gap:14px;text-decoration:none;padding:12px 18px 12px 14px;border-radius:16px;background:var(--grey);transition:transform .35s var(--ease)}
+.rating:hover{transform:translateY(-2px)}
+.rating .g{width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.rating .g svg{width:18px;height:18px}
+.rating b{font:800 22px/1 var(--head);color:var(--navy-d)}
+.stars{color:#f5a623;letter-spacing:2px;font-size:15px}
+.rating small{display:block;font-size:13.5px;color:var(--mute);line-height:1.3}
+.photo{position:relative;justify-self:end;width:min(100%,500px)}
+.photo .frame{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:852/1080;background:#dfe6f2;box-shadow:0 40px 80px -40px rgba(19,34,61,.55)}
+.photo .frame img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.photo .back{position:absolute;inset:28px -24px -24px 28px;border-radius:30px;background:var(--navy);z-index:-1}
+.zig{position:absolute;left:-58px;top:12%;width:52px;height:auto;overflow:visible}
+.zig path{fill:none;stroke:var(--blue-l);stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.badge{position:absolute;left:-36px;bottom:34px;display:flex;align-items:center;gap:12px;background:#fff;border-radius:18px;padding:12px 18px 12px 12px;box-shadow:0 20px 40px -18px rgba(19,34,61,.45);max-width:290px}
+.badge img{width:52px;height:52px}
+.badge span{font:600 14px/1.35 var(--head);color:var(--navy-d)}
+
+/* madrid band */
+.band{background:var(--navy);color:#fff}
+.band .wrap{display:flex;align-items:center;justify-content:center;gap:24px;padding-block:34px}
+.band img{width:84px;height:84px;border-radius:50%;background:#fff;padding:4px}
+.band p{font:600 clamp(18px,1.7vw,23px)/1.35 var(--head)}
+.band p b{display:block;font-weight:800}
+
+/* sections */
+section{scroll-margin-top:80px}
+.sec{padding-block:clamp(80px,12vh,140px)}
+.grey{background:var(--grey)}
+.head{text-align:center;max-width:760px;margin:0 auto clamp(44px,6vh,70px)}
+.head h2{font-size:clamp(34px,4vw,56px);font-weight:800}
+.head p{color:var(--mute);margin-top:16px;font-size:18px}
+h2 em{font-style:normal;color:var(--blue)}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border-radius:var(--r);padding:30px 26px 32px;display:flex;flex-direction:column;gap:14px;border:1px solid var(--line);transition:transform .45s var(--ease),box-shadow .45s var(--ease),border-color .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 30px 50px -30px rgba(19,34,61,.45);border-color:transparent}
+.card .ic{width:58px;height:58px;border-radius:16px;background:linear-gradient(140deg,var(--navy),var(--blue-l));display:grid;place-items:center;color:#fff;margin-bottom:6px;transition:transform .45s var(--ease)}
+.card:hover .ic{transform:rotate(-6deg) scale(1.05)}
+.card .ic svg{width:30px;height:30px}
+.card h3{font-size:23px;font-weight:800}
+.card .q{font:600 16.5px/1.45 var(--head);color:var(--navy)}
+.card p:last-child{color:var(--mute);font-size:15.5px;line-height:1.6}
+
+/* para quem */
+.serve .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(40px,7vw,110px);align-items:center}
+.serve h2{font-size:clamp(34px,4vw,54px);font-weight:800;margin-bottom:24px}
+.serve .txt>p{color:var(--mute);margin-bottom:28px;font-size:18px}
+.list{list-style:none;margin:0 0 34px;padding:0;display:grid;gap:14px}
+.list li{display:grid;grid-template-columns:30px 1fr;gap:12px;align-items:start}
+.list li svg{width:26px;height:26px;color:var(--blue);margin-top:1px}
+.list b{font-family:var(--head);color:var(--navy-d)}
+.note{font-size:16px;color:var(--mute);margin:-8px 0 30px;padding-left:16px;border-left:3px solid var(--blue-l)}
+.video{position:relative;justify-self:center;width:min(100%,380px);aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:var(--navy-d);box-shadow:0 40px 80px -40px rgba(19,34,61,.6)}
+.video video{width:100%;height:100%;object-fit:cover}
+.video .play{position:absolute;inset:0;display:grid;place-items:center;border:0;background:linear-gradient(180deg,transparent 45%,rgba(19,34,61,.75));cursor:pointer;color:#fff}
+.video .play .c{width:86px;height:86px;border-radius:50%;background:rgba(255,255,255,.95);color:var(--navy);display:grid;place-items:center;transition:transform .4s var(--ease);box-shadow:0 0 0 0 rgba(255,255,255,.5);animation:pulse 2.6s infinite}
+.video .play:hover .c{transform:scale(1.08)}
+.video .play .c svg{width:32px;height:32px;margin-left:5px}
+.video .play .cap{position:absolute;left:22px;right:22px;bottom:22px;text-align:left;font:700 18px/1.3 var(--head)}
+.video .play .cap small{display:block;font:500 14px/1.4 var(--body);opacity:.85}
+.video.playing .play{display:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,255,255,.55)}70%{box-shadow:0 0 0 22px rgba(255,255,255,0)}100%{box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+
+/* counters */
+.counters{background:linear-gradient(120deg,var(--navy-d),var(--navy));color:#fff;position:relative;overflow:hidden}
+.counters::after{content:"";position:absolute;right:-60px;top:50%;width:300px;height:300px;transform:translateY(-50%);background:url(img/logo-branca.png) center/contain no-repeat;opacity:.06}
+.counters .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-block:clamp(60px,9vh,90px);text-align:center;position:relative;z-index:1}
+.num{font:800 clamp(48px,5.6vw,80px)/1 var(--head);letter-spacing:-.03em}
+.counters p{margin-top:12px;font:600 17px/1.3 var(--head);color:#c9d6ee}
+
+/* tratamento */
+.trat .wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(40px,7vw,110px);align-items:start}
+.trat .pic{position:sticky;top:110px;border-radius:26px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 40px 80px -45px rgba(19,34,61,.6)}
+.trat .pic img{width:100%;height:100%;object-fit:cover;object-position:62% 50%}
+.trat h2{font-size:clamp(34px,4vw,54px);font-weight:800;margin-bottom:40px}
+.step{display:grid;grid-template-columns:64px 1fr;gap:20px;padding:28px 0;border-top:1px solid var(--line)}
+.step:last-of-type{border-bottom:1px solid var(--line);margin-bottom:36px}
+.step .n{font:800 34px/1 var(--head);color:var(--blue-l)}
+.step h3{font-size:22px;font-weight:800;margin-bottom:10px}
+.step p{color:var(--mute)}
+
+/* quem sou */
+.sobre .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(40px,7vw,110px);align-items:center}
+.sobre .kicker{margin-bottom:16px}
+.sobre h2{font-size:clamp(40px,4.6vw,64px);font-weight:800;margin-bottom:28px}
+.sobre .txt p{color:var(--mute);margin-bottom:18px}
+.sobre .txt p:first-of-type{font-size:19px;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.chips span{font:600 14.5px/1 var(--head);color:var(--navy);background:var(--grey);border-radius:999px;padding:12px 16px}
+.sobre .pic{position:relative}
+.sobre .pic .frame{border-radius:28px;overflow:hidden;aspect-ratio:682/900;box-shadow:0 40px 80px -45px rgba(19,34,61,.6)}
+.sobre .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+.sobre .sign{position:absolute;right:-18px;bottom:30px;background:var(--navy);color:#fff;border-radius:18px;padding:16px 22px;font:700 15px/1.35 var(--head);box-shadow:0 24px 40px -20px rgba(19,34,61,.6)}
+.sobre .sign small{display:block;font:500 13px/1.3 var(--body);color:#c9d6ee}
+
+/* depoimentos */
+.score{display:inline-flex;align-items:center;gap:14px;margin-top:22px;padding:12px 20px;border-radius:999px;background:#fff;border:1px solid var(--line)}
+.score b{font:800 26px/1 var(--head);color:var(--navy-d)}
+.score small{font-size:14.5px;color:var(--mute)}
+.quotes{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.quote{margin:0;background:#fff;border-radius:var(--r);padding:30px 26px;display:flex;flex-direction:column;gap:18px;border:1px solid var(--line);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.quote:hover{transform:translateY(-3px);box-shadow:0 30px 50px -32px rgba(19,34,61,.45)}
+.quote blockquote{margin:0;font:500 16.5px/1.6 var(--body);color:var(--ink);flex:1}
+.quote blockquote::before{content:"\201C";display:block;font:800 54px/.6 var(--head);color:var(--blue-l);margin-bottom:12px}
+.quote footer{font-size:14px;color:var(--mute);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.more{text-align:center;margin-top:44px}
+.fine{text-align:center;font-size:14px;color:var(--mute);margin-top:18px}
+
+/* instagram */
+.insta .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:clamp(24px,4vw,56px);align-items:center;background:linear-gradient(120deg,#fff,#eef2fa);border:1px solid var(--line);border-radius:28px;padding:clamp(28px,4vw,48px);max-width:calc(var(--max) - 2*var(--px))}
+.insta img{width:120px;height:auto;border-radius:50%}
+.insta h2{font-size:clamp(26px,2.8vw,38px);font-weight:800;margin-bottom:8px}
+.insta p{color:var(--mute)}
+.insta .h{font:700 17px/1.3 var(--head);color:var(--navy);margin-bottom:6px}
+
+/* contato */
+.contato{background:var(--navy-d);color:#fff;padding-block:clamp(80px,12vh,130px) 0}
+.contato .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px)}
+.contato h2{color:#fff;font-size:clamp(38px,4.4vw,60px);font-weight:800;margin-bottom:20px}
+.contato .intro{color:#c9d6ee;margin-bottom:36px;font-size:18px;max-width:28em}
+.info{list-style:none;margin:0;padding:0;display:grid;gap:22px}
+.info li{display:grid;grid-template-columns:48px 1fr;gap:16px;align-items:center}
+.info .i{width:48px;height:48px;border-radius:14px;background:rgba(255,255,255,.08);display:grid;place-items:center;color:var(--blue-l)}
+.info .i svg{width:22px;height:22px}
+.info b{display:block;font:700 16px/1.3 var(--head)}
+.info span,.info a{color:#c9d6ee;font-size:15.5px;text-decoration:none}
+.info a:hover{color:#fff;text-decoration:underline}
+.form{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:24px;padding:clamp(24px,3vw,38px)}
+.form h3{color:#fff;font-size:24px;margin-bottom:6px}
+.form>p{color:#c9d6ee;font-size:15px;margin-bottom:22px}
+.form label{display:block;font:600 14px/1 var(--head);color:#dbe4f5;margin:16px 0 8px}
+.form input,.form textarea,.form select{width:100%;font:400 16px/1.4 var(--body);color:#fff;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:14px 16px;transition:border-color .3s,background .3s}
+.form select option{color:var(--ink)}
+.form textarea{min-height:110px;resize:vertical}
+.form input:focus,.form textarea:focus,.form select:focus{outline:0;border-color:var(--blue-l);background:rgba(255,255,255,.1)}
+.form .btn{width:100%;justify-content:center;margin-top:22px}
+.foot{border-top:1px solid rgba(255,255,255,.1);margin-top:clamp(70px,10vh,110px)}
+.foot .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:28px;font-size:14px;color:#9fb0cf;grid-template-columns:none}
+.foot .brand b{color:#fff}
+.foot .brand small{color:#9fb0cf}
+.foot a{color:#c9d6ee}
+
+/* whatsapp float */
+.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.45);transition:transform .35s var(--ease)}
+.wa:hover{transform:translateY(-3px) scale(1.04)}
+.wa svg{width:32px;height:32px}
+
+/* reveal */
+.js [data-r]{opacity:0;transform:translateY(28px)}
+.js .hero [data-h],.js .badge{opacity:0}
+.js .hero h1 .ln>span{transform:translateY(110%)}
+
+@media (max-width:1100px){
+  .nav,.top .social{display:none}
+  .burger{display:grid}
+  .top .btn{display:none}
+  .top.open .nav{display:flex;position:fixed;top:78px;left:0;right:0;flex-direction:column;background:#fff;padding:16px var(--px) 26px;border-bottom:1px solid var(--line);box-shadow:0 30px 40px -30px rgba(19,34,61,.4)}
+  .top.open .nav a{font-size:19px;padding:14px 0}
+  .top.open .nav a::after{left:0;right:auto;width:40px}
+  .top.open .burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .top.open .burger span:nth-child(2){opacity:0}
+  .top.open .burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+  .cards,.quotes{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:860px){
+  .hero .wrap,.serve .wrap,.trat .wrap,.sobre .wrap,.contato .wrap{grid-template-columns:1fr}
+  .hero{padding-top:110px}
+  .hero .txt,.serve .txt,.trat .txt,.sobre .txt{min-width:0}
+  .hero h1{white-space:normal;font-size:clamp(36px,10.5vw,56px)}
+  .kicker{letter-spacing:.1em}
+  .photo{justify-self:center;width:min(88%,440px);margin-top:10px}
+  .zig{left:-34px;width:34px}
+  .badge{left:-8%;bottom:20px}
+  .trat .pic{position:relative;top:0;aspect-ratio:4/3}
+  .sobre .pic{order:-1;width:min(100%,460px);justify-self:center}
+  .sobre .sign{right:10px}
+  .insta .wrap{grid-template-columns:1fr;text-align:center;justify-items:center}
+  .counters .wrap{grid-template-columns:1fr;gap:38px}
+  .band .wrap{flex-direction:column;text-align:center;gap:14px}
+}
+@media (max-width:600px){
+  body{font-size:16.5px}
+  .cards,.quotes{grid-template-columns:1fr}
+  .hero .ctas .btn{flex:1 1 100%;justify-content:center}
+  .badge{position:relative;left:auto;bottom:auto;margin:-40px 14px 0;width:auto;max-width:none}
+  .foot .wrap{flex-direction:column;text-align:center}
+  .wa{width:56px;height:56px;right:16px;bottom:16px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .js [data-r]{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<!-- Prévia FC Design: recriação do site oficinadapostura.com (cópia do Wayback, out/2024), mesmas seções, cores e textos, com melhorias de velocidade, celular e acabamento.
+     A confirmar com o Dr. Vinicius: número do CREFITO (rodapé), anos de experiência (o site antigo dizia 16 anos em 2024) e os números dos contadores. -->
+<a class="skip" href="#inicio">Pular para o conteúdo</a>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="Oficina da Postura, início">
+      <img src="img/logo.png" alt="" width="40" height="40">
+      <span><b>Dr. Vinicius Sá</b><small>Oficina da Postura</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#inicio">Início</a>
+      <a href="#osteopatia">Osteopatia</a>
+      <a href="#tratamento">Tratamento</a>
+      <a href="#quem-sou">Quem sou</a>
+      <a href="#depoimentos">Depoimentos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="social">
+      <a href="https://www.instagram.com/vinipaesa/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+      <a href="https://www.youtube.com/watch?v=ugPSGU4eJf8" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.1V8.9l5.8 3.1-5.8 3.1Z"/></svg></a>
+    </div>
+    <a class="btn btn-primary wa-link" href="#">Agendar consulta</a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="wrap">
+    <div class="txt">
+      <span class="kicker" data-h>Osteopatia na Tijuca · Rio de Janeiro</span>
+      <h1><span class="ln"><span>Dr. Vinicius Sá</span></span></h1>
+      <p class="role" data-h>Osteopata D.O.</p>
+      <p class="lead" data-h>Cuidado para dores musculares e articulares, com um tratamento fisioterapêutico e osteopático pensado para o seu caso, do diagnóstico aos exercícios para casa.</p>
+      <div class="ctas" data-h>
+        <a class="btn btn-primary wa-link" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4ZM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>Agendar consulta</a>
+        <a class="btn btn-ghost" href="#osteopatia">Conheça a osteopatia</a>
+      </div>
+      <a class="rating" data-h href="https://www.google.com/maps/search/?api=1&amp;query=Oficina+da+Postura+Dr+Vinicius+S%C3%A1" target="_blank" rel="noopener">
+        <span class="g"><svg viewBox="0 0 24 24"><path fill="#4285F4" d="M22.6 12.3c0-.8-.1-1.5-.2-2.2H12v4.3h5.9a5 5 0 0 1-2.2 3.3v2.7h3.6c2.1-1.9 3.3-4.8 3.3-8.1Z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.7c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.8A11 11 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.8 14.2a6.6 6.6 0 0 1 0-4.3V7H2.1a11 11 0 0 0 0 9.9l3.7-2.7Z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7l3.7 2.9C6.7 7.3 9.1 5.4 12 5.4Z"/></svg></span>
+        <b>5,0</b>
+        <span><span class="stars" aria-hidden="true">★★★★★</span><small>102 avaliações no Google</small></span>
+      </a>
+    </div>
+    <div class="photo" data-h>
+      <svg class="zig" viewBox="0 0 60 150" aria-hidden="true"><path d="M14 8 46 30 14 52 46 75 14 98 46 120 14 142"/></svg>
+      <div class="back"></div>
+      <div class="frame"><img src="img/vinicius-coluna.jpg" alt="Dr. Vinicius Sá segurando um modelo de coluna vertebral no consultório" width="852" height="1280" fetchpriority="high"></div>
+      <div class="badge"><img src="img/escola-madrid.png" alt="" width="52" height="52"><span>Docente da Escola de Osteopatía de Madrid</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap" data-r>
+    <img src="img/escola-madrid.png" alt="Logo da Escola de Osteopatía de Madrid Brasil" width="84" height="84" loading="lazy">
+    <p>Membro do corpo docente da<b>Escola de Osteopatía de Madrid</b></p>
+  </div>
+</div>
+
+<section class="sec grey" id="osteopatia">
+  <div class="wrap">
+    <div class="head" data-r>
+      <h2>A osteopatia é para quem <em>busca…</em></h2>
+      <p>Técnicas manuais para tratar a causa da dor e devolver o movimento.</p>
+    </div>
+    <div class="cards">
+      <article class="card" data-r>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2v3M12 8v2.5M12 13.5V16M12 19v3"/><rect x="8.5" y="5" width="7" height="3" rx="1.5"/><rect x="8.5" y="10.5" width="7" height="3" rx="1.5"/><rect x="8.5" y="16" width="7" height="3" rx="1.5"/></svg></div>
+        <h3>Dor nas costas</h3>
+        <p class="q">Sofre de dores nas costas? Técnicas osteopáticas para aliviar a dor e recuperar a mobilidade.</p>
+        <p>Técnicas manuais direcionadas para reduzir a dor nas costas e restaurar a sua qualidade de vida.</p>
+      </article>
+      <article class="card" data-r>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 2v6.5a3 3 0 0 0 6 0V2"/><path d="M9 22v-6.5a3 3 0 0 1 6 0V22"/><path d="M7 12h10"/></svg></div>
+        <h3>Problemas nas articulações</h3>
+        <p class="q">Dores nas articulações? A osteopatia trabalha a função articular.</p>
+        <p>Cuidado com joelhos, ombros e quadris, melhorando a mobilidade e reduzindo a dor para uma vida mais ativa.</p>
+      </article>
+      <article class="card" data-r>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3a7 7 0 0 0-7 7c0 2.4 1.2 4 2.5 5.3V19a2 2 0 0 0 2 2h5a2 2 0 0 0 2-2v-3.7C17.8 14 19 12.4 19 10a7 7 0 0 0-7-7Z"/><path d="m10 8 2 2.5L10.5 13"/></svg></div>
+        <h3>Cefaleias e enxaquecas</h3>
+        <p class="q">Sofre com dores de cabeça? A osteopatia pode aliviar tensões e melhorar a circulação.</p>
+        <p>Tratamento osteopático voltado para as cefaleias crônicas, buscando alívio e bem-estar.</p>
+      </article>
+      <article class="card" data-r>
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="15" cy="4.5" r="2"/><path d="m11 21 2.5-6-3-2.5L12 8l3.5 2.5L19 11"/><path d="M12 8 8 9.5 6 13M9 16l-3.5 1"/></svg></div>
+        <h3>Lesões esportivas</h3>
+        <p class="q">Lesões esportivas? A osteopatia ajuda na recuperação e na prevenção de novas lesões.</p>
+        <p>Técnicas osteopáticas para você voltar ao seu melhor desempenho com segurança.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec serve">
+  <div class="wrap">
+    <div class="txt">
+      <span class="kicker" data-r>Osteopatia</span>
+      <h2 data-r style="margin-top:16px">Osteopatia: para quem <em>serve?</em></h2>
+      <p data-r>A osteopatia é uma terapia manual que trata e previne problemas de saúde, com foco na integridade estrutural do corpo. Com técnicas de manipulação, alongamento e massagem, o osteopata melhora a mobilidade das articulações, alivia tensões musculares e estimula a capacidade natural do corpo de se recuperar.</p>
+      <ul class="list" data-r>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".18" fill="currentColor" stroke="none"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><b>Dor nas costas:</b> alivia dores e restaura a mobilidade.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".18" fill="currentColor" stroke="none"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><b>Problemas nas articulações:</b> melhora a função e reduz a dor em joelhos, ombros e quadris.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".18" fill="currentColor" stroke="none"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><b>Cefaleias e enxaquecas:</b> reduz tensões e melhora a circulação.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".18" fill="currentColor" stroke="none"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><b>Lesões esportivas:</b> ajuda na recuperação e na prevenção de novas lesões.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".18" fill="currentColor" stroke="none"/><path d="m7.5 12.5 3 3 6-6.5"/></svg><span><b>Gestantes:</b> alivia desconfortos da gravidez e melhora a qualidade de vida.</span></li>
+      </ul>
+      <p class="note" data-r>Indicada para quem busca um tratamento natural e integral para a saúde e o bem-estar.</p>
+      <a class="btn btn-primary wa-link" href="#" data-r>Agendar consulta</a>
+    </div>
+    <div class="video" id="video" data-r>
+      <video src="video/osteopatia.mp4" poster="video/poster.jpg" preload="none" playsinline controlslist="nodownload"></video>
+      <button class="play" type="button" aria-label="Assistir ao vídeo do Dr. Vinicius sobre osteopatia">
+        <span class="c"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.9l12-7.5a1 1 0 0 0 0-1.8l-12-7.5A1 1 0 0 0 7 4.5Z"/></svg></span>
+        <span class="cap">O que é osteopatia?<small>Dr. Vinicius explica em 1 minuto</small></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<div class="counters">
+  <div class="wrap">
+    <div data-r><div class="num">+<span data-n="16">16</span></div><p>Anos de experiência</p></div>
+    <div data-r><div class="num">+<span data-n="18000">18.000</span></div><p>Pacientes atendidos</p></div>
+    <div data-r><div class="num">+<span data-n="15000">15.000</span></div><p>Tratamentos realizados</p></div>
+  </div>
+</div>
+
+<section class="sec trat" id="tratamento">
+  <div class="wrap">
+    <div class="pic" data-r><img src="img/atendimento.jpg" alt="Dr. Vinicius avaliando a coluna de uma paciente em pé no consultório" width="1024" height="682" loading="lazy"></div>
+    <div class="txt">
+      <span class="kicker" data-r>Tratamento</span>
+      <h2 data-r style="margin-top:16px">Como funciona o meu <em>tratamento?</em></h2>
+      <div class="step" data-r>
+        <span class="n">01</span>
+        <div><h3>Acolhimento e avaliação</h3><p>No início do tratamento, recebemos o paciente em nosso consultório, um espaço pensado para oferecer conforto e atenção a quem enfrenta dores. Fazemos uma avaliação minuciosa, examinando a história da queixa e o funcionamento do corpo para um diagnóstico preciso.</p></div>
+      </div>
+      <div class="step" data-r>
+        <span class="n">02</span>
+        <div><h3>Testes e técnicas</h3><p>Depois da avaliação, fazemos testes para garantir que o tratamento não seja contraindicado, identificando, por exemplo, a presença de fraturas. Com a palpação, encontramos pontos de rigidez e relacionamos essas informações com a queixa principal. O tratamento começa com técnicas articulatórias, estalos (thrust), liberações miofasciais e alongamentos.</p></div>
+      </div>
+      <div class="step" data-r>
+        <span class="n">03</span>
+        <div><h3>Periodicidade e exercícios</h3><p>Juntos, definimos a periodicidade do tratamento. Também são recomendados exercícios para fazer em casa, que complementam o tratamento e ajudam a manter os resultados.</p></div>
+      </div>
+      <a class="btn btn-primary wa-link" href="#" data-r>Agendar consulta</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec sobre grey" id="quem-sou">
+  <div class="wrap">
+    <div class="txt">
+      <span class="kicker" data-r>Quem sou</span>
+      <h2 data-r>Osteopata <em>Vinicius Sá</em></h2>
+      <p data-r>Sou fisioterapeuta há 16 anos e sempre tive uma paixão profunda pela terapia manual e pelo tratamento de pacientes com dores crônicas e agudas. Ainda na faculdade, tive a honra de ser trainee de professores renomados nessa área.</p>
+      <p data-r>Depois da graduação, encontrei no RPG do mestre Philippe Souchard um vasto conhecimento sobre o uso das cadeias musculares para aliviar as dores dos meus pacientes. Percebi que entender o envolvimento das cadeias musculares na causa da dor era essencial para o sucesso do tratamento.</p>
+      <p data-r>Com o tempo, comecei a atender casos muito complexos e senti que precisava de mais ferramentas. Decidi estudar Osteopatia: foram 5 anos de estudos intensivos na maior escola de Osteopatia do mundo. Hoje me aprofundo em Neurociência, para entender a dor de forma ainda mais profunda e aprimorar cada vez mais o meu atendimento.</p>
+      <p data-r>É uma jornada de aprendizado contínuo e dedicação, sempre com foco em proporcionar alívio e bem-estar aos meus pacientes.</p>
+      <div class="chips" data-r><span>Osteopata D.O.</span><span>Docente em Osteopatia</span><span>RPG · Philippe Souchard</span><span>Neurociência da dor</span></div>
+    </div>
+    <div class="pic" data-r>
+      <div class="frame"><img src="img/vinicius-retrato.jpg" alt="Retrato do Dr. Vinicius Sá sorrindo no consultório" width="682" height="1024" loading="lazy"></div>
+      <div class="sign">Dr. Vinicius Sá, D.O.<small>Fisioterapeuta e osteopata</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="depoimentos">
+  <div class="wrap">
+    <div class="head" data-r>
+      <h2>O que dizem dos <em>meus serviços…</em></h2>
+      <div class="score"><b>5,0</b><span class="stars" aria-hidden="true">★★★★★</span><small>102 avaliações no Google</small></div>
+    </div>
+    <div class="quotes">
+      <figure class="quote" data-r><blockquote>Excelente profissional, atencioso, competente, estudioso, tem muita empatia com seus pacientes.</blockquote><footer><span>Paciente</span><span class="stars" aria-label="5 estrelas">★★★★★</span></footer></figure>
+      <figure class="quote" data-r><blockquote>Atende com muita atenção, explica os processos a serem feitos, tem a preocupação de pedir que o paciente informe como tem se sentido após as consultas, o que é raro nos tempos atuais.</blockquote><footer><span>Paciente</span><span class="stars" aria-label="5 estrelas">★★★★★</span></footer></figure>
+      <figure class="quote" data-r><blockquote>Sou profissional da área e fui atendido pelo Dr. Vinicius. O atendimento foi de excelência desde a avaliação ao término da sessão. Recomendo demais!</blockquote><footer><span>Paciente</span><span class="stars" aria-label="5 estrelas">★★★★★</span></footer></figure>
+      <figure class="quote" data-r><blockquote>Desde o primeiro atendimento, fui recebida de forma acolhedora e personalizada. Ele é paciente e tem grande conhecimento técnico.</blockquote><footer><span>Paciente</span><span class="stars" aria-label="5 estrelas">★★★★★</span></footer></figure>
+    </div>
+    <div class="more" data-r><a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Oficina+da+Postura+Dr+Vinicius+S%C3%A1" target="_blank" rel="noopener">Ver todas as avaliações no Google</a></div>
+    <p class="fine">Trechos de avaliações públicas no Google, sem identificação dos pacientes. Cada caso é avaliado individualmente.</p>
+  </div>
+</section>
+
+<section class="sec insta" style="padding-top:0">
+  <div class="wrap" data-r>
+    <img src="img/perfil.png" alt="Foto de perfil do Dr. Vinicius Sá no Instagram" width="200" height="181" loading="lazy">
+    <div>
+      <h2>Me acompanhe no Instagram</h2>
+      <p class="h">@vinipaesa · Dr. Vinicius Sá, D.O.</p>
+      <p>Casos clínicos, saúde da mulher, o lado bom da dor e depoimentos de pacientes.</p>
+    </div>
+    <a class="btn btn-primary" href="https://www.instagram.com/vinipaesa/" target="_blank" rel="noopener">Seguir no Instagram</a>
+  </div>
+</section>
+</main>
+
+<footer class="contato" id="contato">
+  <div class="wrap">
+    <div>
+      <span class="kicker" style="color:var(--blue-l)" data-r>Contato</span>
+      <h2 data-r style="margin-top:16px">Entre em contato</h2>
+      <p class="intro" data-r>Atendimento no consultório da Tijuca. Mande uma mensagem para agendar a sua avaliação.</p>
+      <ul class="info" data-r>
+        <li><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><div><b>Rua Conde de Bonfim, 255, sala 903</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Rua+Conde+de+Bonfim+255+Tijuca+Rio+de+Janeiro" target="_blank" rel="noopener">Tijuca, Rio de Janeiro · Como chegar</a></div></li>
+        <li><span class="i"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4ZM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg></span><div><b>WhatsApp</b><a class="wa-link" href="#">(21) 97917-8281</a></div></li>
+        <li><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></span><div><b>Instagram</b><a href="https://www.instagram.com/vinipaesa/" target="_blank" rel="noopener">@vinipaesa</a></div></li>
+      </ul>
+    </div>
+    <form class="form" id="form" data-r>
+      <h3>Agende pelo WhatsApp</h3>
+      <p>Preencha e a mensagem abre pronta no WhatsApp.</p>
+      <label for="f-nome">Seu nome</label>
+      <input id="f-nome" name="nome" autocomplete="name" required>
+      <label for="f-motivo">O que você sente?</label>
+      <select id="f-motivo" name="motivo">
+        <option>Dor nas costas</option>
+        <option>Dor nas articulações</option>
+        <option>Dor de cabeça ou enxaqueca</option>
+        <option>Lesão esportiva</option>
+        <option>Desconforto na gestação</option>
+        <option>Outro motivo</option>
+      </select>
+      <label for="f-msg">Mensagem (opcional)</label>
+      <textarea id="f-msg" name="msg" placeholder="Conte um pouco sobre a sua dor"></textarea>
+      <button class="btn btn-white" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4ZM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>Enviar pelo WhatsApp</button>
+    </form>
+  </div>
+  <div class="foot">
+    <div class="wrap">
+      <a class="brand" href="#inicio"><img src="img/logo-branca.png" alt="" width="40" height="40" loading="lazy"><span><b>Dr. Vinicius Sá</b><small>Osteopata D.O. · Fisioterapeuta<!-- TODO: CREFITO-2 nº a confirmar --></small></span></a>
+      <span>© 2026 Dr. Vinicius de Sá · Osteopata. Todos os direitos reservados.</span>
+      <span>Prévia por FC Design</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa wa-link" href="#" aria-label="Falar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.2-.3.2-.6.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4ZM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg></a>
+
+<script>
+(function(){
+  var WA='https://wa.me/5521979178281';
+  var hello='Olá, vim pelo site e quero saber mais do serviço.';
+  document.querySelectorAll('.wa-link').forEach(function(a){a.href=WA+'?text='+encodeURIComponent(hello);a.target='_blank';a.rel='noopener';});
+  document.getElementById('form').addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=this.nome.value.trim(), m=this.motivo.value, t=this.msg.value.trim();
+    var txt='Olá, Dr. Vinicius! Meu nome é '+n+'. Vim pelo site e gostaria de agendar uma avaliação. Motivo: '+m+'.'+(t?' '+t:'');
+    window.open(WA+'?text='+encodeURIComponent(txt),'_blank','noopener');
+  });
+
+  var top=document.getElementById('top'), burger=document.getElementById('burger');
+  burger.addEventListener('click',function(){var o=top.classList.toggle('open');burger.setAttribute('aria-expanded',o);burger.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');});
+  document.querySelectorAll('#nav a').forEach(function(a){a.addEventListener('click',function(){top.classList.remove('open');burger.setAttribute('aria-expanded','false');});});
+
+  var v=document.getElementById('video'), vid=v.querySelector('video');
+  v.querySelector('.play').addEventListener('click',function(){v.classList.add('playing');vid.controls=true;vid.play();});
+
+  var bar=document.getElementById('progress');
+  function onScroll(){var y=scrollY,h=document.documentElement.scrollHeight-innerHeight;top.classList.toggle('scrolled',y>10);bar.style.transform='scaleX('+(h>0?y/h:0)+')';}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+  var links=[].slice.call(document.querySelectorAll('#nav a'));
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id);});}});},{rootMargin:'-45% 0px -50% 0px'});
+  ['inicio','osteopatia','tratamento','quem-sou','depoimentos','contato'].forEach(function(id){io.observe(document.getElementById(id));});
+
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  addEventListener('load',function(){
+    if(!window.gsap||reduce){document.documentElement.classList.remove('js');return;}
+    gsap.registerPlugin(ScrollTrigger);
+    var zig=document.querySelector('.zig path'), L=zig.getTotalLength();
+    gsap.set(zig,{strokeDasharray:L,strokeDashoffset:L});
+    var tl=gsap.timeline({defaults:{ease:'expo.out'}});
+    tl.fromTo('.hero h1 .ln>span',{yPercent:110},{yPercent:0,y:0,duration:1.2})
+      .fromTo('.hero [data-h]',{y:26,opacity:0},{y:0,opacity:1,duration:1,stagger:.08},'-=.9')
+      .fromTo('.photo .frame',{clipPath:'inset(100% 0% 0% 0% round 28px)'},{clipPath:'inset(0% 0% 0% 0% round 28px)',duration:1.4,ease:'expo.inOut'},'-=1.1')
+      .fromTo('.photo .back',{x:-30,y:-30,opacity:0},{x:0,y:0,opacity:1,duration:1.2},'-=.8')
+      .to(zig,{strokeDashoffset:0,duration:1.6,ease:'power2.inOut'},'-=1')
+      .fromTo('.badge',{y:20,opacity:0},{y:0,opacity:1,duration:.9},'-=1.2');
+    gsap.to('.photo .frame img',{yPercent:6,scale:1.06,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+    gsap.utils.toArray('[data-r]:not(.card):not(.quote)').forEach(function(el){
+      gsap.to(el,{opacity:1,y:0,duration:1,ease:'expo.out',scrollTrigger:{trigger:el,start:'top 88%',once:true}});
+    });
+    ScrollTrigger.batch('.card,.quote',{start:'top 88%',once:true,onEnter:function(b){gsap.to(b,{opacity:1,y:0,stagger:.1,duration:1,ease:'expo.out',overwrite:true});}});
+    document.querySelectorAll('[data-n]').forEach(function(el){
+      var n=+el.dataset.n, o={v:0};
+      ScrollTrigger.create({trigger:el,start:'top 85%',once:true,onEnter:function(){gsap.to(o,{v:n,duration:2.2,ease:'power3.out',onUpdate:function(){el.textContent=Math.round(o.v).toLocaleString('pt-BR');}});}});
+    });
+  });
+})();
+</script>
+</body>
+</html>
